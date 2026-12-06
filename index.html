@@ -26,6 +26,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Rohan Raghu","alternateName":"Rohan K. Raghu","url":"https://rohankraghu.github.io/","description":"Mathematics and artificial intelligence at MIT. Quantitative research, machine learning, and a numeracy nonprofit.","affiliation":{"@type":"CollegeOrUniversity","name":"Massachusetts Institute of Technology"},"sameAs":["https://www.linkedin.com/in/rohan-raghu/","https://github.com/rohanKraghu"]}
 </script>
+<script>(function(e){var c="js";try{if(!matchMedia("(prefers-reduced-motion:reduce)").matches){c+=" building";setTimeout(function(){e.classList.remove("building")},4000)}}catch(x){}e.className=c})(document.documentElement)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap">
@@ -89,23 +90,52 @@
     footer{grid-column:1}
     .photos{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
+  html.js [data-build]{transition:opacity .44s ease,transform .44s cubic-bezier(.22,1,.36,1)}
+  html.js.building [data-build]{opacity:0;transform:translateY(10px)}
+  .build{position:fixed;inset:0;z-index:18;pointer-events:none;overflow:hidden;transition:opacity .26s ease}
+  .build .cur{position:absolute;top:0;left:0;opacity:0;transform:translate3d(-90px,-90px,0);
+    transition:transform .3s cubic-bezier(.4,.85,.3,1),opacity .18s ease;will-change:transform}
+  .build .cur svg{display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.32))}
+  .build .c1 path{fill:var(--accent)}
+  .build .c2 path{fill:#3F8F8A}
+  .build .c3 path{fill:#D6A43A}
+  .build .c4 path{fill:var(--ink)}
+  .build .c5 path{fill:#8A6212}
+  .build .c6 path{fill:var(--muted)}
+  .build .box{position:absolute;border:1.5px solid var(--accent);opacity:0;clip-path:inset(0 100% 100% 0);
+    background:color-mix(in srgb,var(--accent) 8%,transparent);
+    transition:opacity .18s ease,clip-path .26s ease}
+  .build .b2{border-color:#3F8F8A;background:color-mix(in srgb,#3F8F8A 8%,transparent)}
+  .build .b3{border-color:#D6A43A;background:color-mix(in srgb,#D6A43A 8%,transparent)}
+  .build .b4{border-color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent)}
+  .build .b5{border-color:#8A6212;background:color-mix(in srgb,#8A6212 8%,transparent)}
+  .build .b6{border-color:var(--muted);background:color-mix(in srgb,var(--muted) 8%,transparent)}
+  .build .dim{position:absolute;font-size:10px;font-weight:600;letter-spacing:.04em;line-height:1;
+    color:var(--paper);background:var(--accent);padding:3px 5px;white-space:nowrap;opacity:0;
+    transition:opacity .18s ease}
+  .build .d2{background:#3F8F8A}
+  .build .d3{background:#D6A43A;color:var(--ink)}
+  .build .d4{background:var(--ink)}
+  .build .d5{background:#8A6212}
+  .build .d6{background:var(--muted)}
+  @media (prefers-reduced-motion:reduce){.build{display:none}html.js [data-build]{transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wrap">
 <aside>
-  <div class="art"><canvas id="lorenz" aria-hidden="true"></canvas></div>
-  <h1>Rohan Raghu</h1>
-  <div class="g">Founder at Numeraldo.<br>MIT, Class of 2030.</div>
+  <div class="art" data-build><canvas id="lorenz" aria-hidden="true"></canvas></div>
+  <h1 data-build>Rohan Raghu</h1>
+  <div class="g" data-build>Founder at Numeraldo.<br>MIT, Class of 2030.</div>
   <ul class="links">
-    <li><a href="mailto:rohansky@mit.edu">Email</a></li>
-    <li><a href="https://www.linkedin.com/in/rohan-raghu/" rel="noopener">LinkedIn</a></li>
-    <li><a href="https://github.com/rohanKraghu" target="_blank" rel="noopener">GitHub</a></li>
-    <li><a href="https://drive.google.com/file/d/1UW79_YkT75EXo4CSBRI5zAsjaoH72mxc/view" target="_blank" rel="noopener">Resume</a></li>
-    <li><a href="https://drive.google.com/file/d/1a4m2MELCSOLzXVYQ5rJhc83yZAnm_Ekg/view" target="_blank" rel="noopener">CV</a></li>
+    <li data-build><a href="mailto:rohansky@mit.edu">Email</a></li>
+    <li data-build><a href="https://www.linkedin.com/in/rohan-raghu/" rel="noopener">LinkedIn</a></li>
+    <li data-build><a href="https://github.com/rohanKraghu" target="_blank" rel="noopener">GitHub</a></li>
+    <li data-build><a href="https://drive.google.com/file/d/1UW79_YkT75EXo4CSBRI5zAsjaoH72mxc/view" target="_blank" rel="noopener">Resume</a></li>
+    <li data-build><a href="https://drive.google.com/file/d/1a4m2MELCSOLzXVYQ5rJhc83yZAnm_Ekg/view" target="_blank" rel="noopener">CV</a></li>
   </ul>
-  <button class="lz-btn" id="lz-toggle" aria-expanded="false" aria-controls="lz-panel">Adjust the attractor</button>
+  <button class="lz-btn" id="lz-toggle" data-build aria-expanded="false" aria-controls="lz-panel">Adjust the attractor</button>
   <div class="lz-panel" id="lz-panel" hidden>
     <p class="lz-eq"><span>dx/dt = σ(y − x)</span><span>dy/dt = x(ρ − z) − y</span><span>dz/dt = xy − βz</span></p>
     <div class="lz-ctl"><span class="k"><label for="lz-sigma">sigma σ</label><output for="lz-sigma" id="lz-sigma-v">10.0</output></span>
@@ -122,103 +152,103 @@
 </aside>
 
 <main id="main">
-  <h2 id="about">about</h2>
-  <p>I'm interested in the moment a number stops being noise and becomes a decision. Most of what I build is about getting from one to the other, whether it is a catalyst model, a market forecast, or somebody's first bank account.</p>
-  <p>Outside work it is mostly cards and dark skies. I practice card magic (I play poker too, and never mix the two), photograph the night sky, and once logged 40 Messier objects from a park path. I've skied and practiced karate since I was 5, and lately I've been hiking before sunrise and cubing: sub-30 on the 3x3, sub-10 on the Pyraminx.</p>
-  <h2 id="work">projects</h2>
-  <div class="item"><span class="t">Countersign</span>. A security layer for AI agents that handle money. It scans what an agent reads for hidden instructions, then checks what the agent does next, so a doctored invoice cannot quietly redirect a payment. <a href="countersign/">project and progress</a>
+  <h2 data-build id="about">about</h2>
+  <p data-build>I'm interested in the moment a number stops being noise and becomes a decision. Most of what I build is about getting from one to the other, whether it is a catalyst model, a market forecast, or somebody's first bank account.</p>
+  <p data-build>Outside work it is mostly cards and dark skies. I practice card magic (I play poker too, and never mix the two), photograph the night sky, and once logged 40 Messier objects from a park path. I've skied and practiced karate since I was 5, and lately I've been hiking before sunrise and cubing: sub-30 on the 3x3, sub-10 on the Pyraminx.</p>
+  <h2 data-build id="work">projects</h2>
+  <div class="item" data-build><span class="t">Countersign</span>. A security layer for AI agents that handle money. It scans what an agent reads for hidden instructions, then checks what the agent does next, so a doctored invoice cannot quietly redirect a payment. <a href="countersign/">project and progress</a>
     <div class="meta">[in development, since 2026] Python, PyTorch, ONNX, FastAPI</div></div>
-  <div class="item"><span class="t">Numeraldo</span>. The numeracy and financial literacy nonprofit I founded and still run. I incorporated the 501(c)(3), wrote the curriculum, built the partnerships, and teach the weekly session myself. <a href="https://numeraldo.org">numeraldo.org</a>
+  <div class="item" data-build><span class="t">Numeraldo</span>. The numeracy and financial literacy nonprofit I founded and still run. I incorporated the 501(c)(3), wrote the curriculum, built the partnerships, and teach the weekly session myself. <a href="https://numeraldo.org">numeraldo.org</a>
     <div class="meta">[running, since 2024] 1,000+ people taught, 20 volunteers, Casio partnership</div>
     <ul class="subs">
       <li><a href="https://numeraldo.org/crash-course/">Financial Literacy Crash Course</a>, 16 free modules for teenagers and seniors</li>
       <li><a href="https://github.com/rohanKraghu/retirement-tool" target="_blank" rel="noopener">Retirement projection calculator</a>, built for workshop attendees, 77 tests</li>
     </ul></div>
-  <div class="item"><span class="t">Honest backtester</span>. A trading-strategy simulator built to catch its own false positives. It starts from the comfortable version of a strategy (Sharpe 6.94) and removes five flattering assumptions one at a time. Letting the model see tomorrow's prices accounted for 94% of the edge by itself; tested honestly across 200 paths, the same strategy earns about 0.22. <a href="honest-backtest/">write-up</a>
+  <div class="item" data-build><span class="t">Honest backtester</span>. A trading-strategy simulator built to catch its own false positives. It starts from the comfortable version of a strategy (Sharpe 6.94) and removes five flattering assumptions one at a time. Letting the model see tomorrow's prices accounted for 94% of the edge by itself; tested honestly across 200 paths, the same strategy earns about 0.22. <a href="honest-backtest/">write-up</a>
     <div class="meta">[open source, 350 tests] Python, NumPy, event-driven, point-in-time data</div></div>
-  <div class="item"><span class="t">Finding planets in starlight</span>. A planet crossing in front of its star dims the light by a fraction of a percent, on a schedule. This pipeline flattens each light curve, searches it for that repeating dip, then scores 23 measurements of every candidate with a gradient-boosted classifier. On real TESS candidates that follow-up has since resolved, it ranks the confirmed planets above the false positives with an average precision of 0.84, against 0.49 for guessing. <a href="transit-detection/">write-up</a>
+  <div class="item" data-build><span class="t">Finding planets in starlight</span>. A planet crossing in front of its star dims the light by a fraction of a percent, on a schedule. This pipeline flattens each light curve, searches it for that repeating dip, then scores 23 measurements of every candidate with a gradient-boosted classifier. On real TESS candidates that follow-up has since resolved, it ranks the confirmed planets above the false positives with an average precision of 0.84, against 0.49 for guessing. <a href="transit-detection/">write-up</a>
     <div class="meta">[open source, 574 tests] Python, scikit-learn, NumPy, SciPy</div></div>
-  <div class="item"><span class="t">Lunar Landing Site Navigator</span>. My NASA Space Apps 2026 project. Pick up to three places to land on the Moon and a date, and it shows the Sun and Earth against each site's real terrain horizon, counts down to the next sunset and Earthset, and scores the stay for power and contact with Earth. Near the south pole two sites 20 km apart can get 100% and 0% sunlight. Positions agree with JPL Horizons to within 0.001°. <a href="lunar-landing-site-navigator/">app</a>
+  <div class="item" data-build><span class="t">Lunar Landing Site Navigator</span>. My NASA Space Apps 2026 project. Pick up to three places to land on the Moon and a date, and it shows the Sun and Earth against each site's real terrain horizon, counts down to the next sunset and Earthset, and scores the stay for power and contact with Earth. Near the south pole two sites 20 km apart can get 100% and 0% sunlight. Positions agree with JPL Horizons to within 0.001°. <a href="lunar-landing-site-navigator/">app</a>
     <div class="meta">[live, NASA Space Apps 2026] Python, JavaScript, JPL DE440, LRO LOLA</div></div>
-  <div class="item"><span class="t">Slopify</span>. A parody store builder. Type any vague idea and it invents a brand, six products, a markup of a few hundred percent and a countdown timer that never ends. Every store is rebuilt from its link, so anyone you send it to sees the same one. <a href="slopify/">open a store</a>
+  <div class="item" data-build><span class="t">Slopify</span>. A parody store builder. Type any vague idea and it invents a brand, six products, a markup of a few hundred percent and a countdown timer that never ends. Every store is rebuilt from its link, so anyone you send it to sees the same one. <a href="slopify/">open a store</a>
     <div class="meta">[live, for fun] HTML, CSS, JavaScript, Canvas</div></div>
 
-  <h2 id="experience">experience</h2>
-  <div class="role"><b>Incoming Intern</b>, Rox <span class="g">(4 weeks), starting Jan 2027</span>
+  <h2 data-build id="experience">experience</h2>
+  <div class="role" data-build><b>Incoming Intern</b>, Rox <span class="g">(4 weeks), starting Jan 2027</span>
     <ul>
       <li><b>Agent orchestration and modularization:</b> transitioning task execution from rigid, hand-coded subagents to a unified architecture where a primary agent delegates complex workflows to general-purpose subagents equipped with modular skills.</li>
       <li><b>Long-horizon agent evaluation and simulation:</b> leveraging time-compressed mock environments to convert historical interaction traces into full simulated rollouts, enabling rapid diagnosis of failure modes and iterative improvements to autonomous agent behavior.</li>
     </ul></div>
-  <div class="role"><b>Founder</b>, <a href="https://numeraldo.org" rel="noopener">Numeraldo</a> <span class="g">(501(c)(3) nonprofit), Sep 2024 to present</span>
+  <div class="role" data-build><b>Founder</b>, <a href="https://numeraldo.org" rel="noopener">Numeraldo</a> <span class="g">(501(c)(3) nonprofit), Sep 2024 to present</span>
     <ul>
       <li>Founded and grew a 501(c)(3) that teaches numeracy and financial literacy to underserved youth, seniors, and people opening their first bank account.</li>
       <li>Designed and led quantitative-reasoning and financial literacy workshops for 1,000+ attendees; guided 120+ through bank account setup and 70+ through Roth IRA retirement planning.</li>
       <li>Secured a Casio calculator sponsorship, and built a weekly math mentorship partnership with the local Boys &amp; Girls Club serving 40+ students.</li>
       <li>Recruited and managed 20 volunteers and raised $1,000+ in grants across two partner organizations.</li>
     </ul></div>
-  <div class="role"><b>Research Astronomer</b>, Exoplanet Watch <span class="g">(NASA Jet Propulsion Laboratory), Dec 2024 to present</span>
+  <div class="role" data-build><b>Research Astronomer</b>, Exoplanet Watch <span class="g">(NASA Jet Propulsion Laboratory), Dec 2024 to present</span>
     <ul>
       <li>Observed and reduced hundreds of exoplanet transit light curves with EXOTIC, refining mid-transit times so the ephemerides stay current for JWST and Ariel follow-up.</li>
       <li>Published validated datasets to the public Exoplanet Watch archive and mentored new observers on calibration and photometry.</li>
     </ul></div>
-  <div class="role"><b>Virtual Metrology Researcher</b>, MIT Center for Transportation and Logistics <span class="g">(Deep Knowledge Lab for Supply Chain and Logistics, Cambridge, MA), Oct 2026 to present</span>
+  <div class="role" data-build><b>Virtual Metrology Researcher</b>, MIT Center for Transportation and Logistics <span class="g">(Deep Knowledge Lab for Supply Chain and Logistics, Cambridge, MA), Oct 2026 to present</span>
     <ul>
       <li>Prototyping a decision-oriented virtual metrology framework, augmented with generative AI, for yield-risk control at the unit-process level in high-mix semiconductor manufacturing.</li>
       <li>Supervised by Dr. Elenna Dugundji and Dr. Ziyan Li.</li>
     </ul></div>
-  <div class="role"><b>Hedge Fund Analyst</b>, TruSuccess Investments <span class="g">(Rockaway, NJ), Jun to Aug 2025</span>
+  <div class="role" data-build><b>Hedge Fund Analyst</b>, TruSuccess Investments <span class="g">(Rockaway, NJ), Jun to Aug 2025</span>
     <ul>
       <li>Raised annual returns by 5% with quantitative models of proprietary equity and macroeconomic data, built on statistical inference and time-series analysis.</li>
       <li>Built a Python forecasting and back-testing framework from scratch: regression models, volatility and moving-average indicators, sentiment signals, and reusable data-ingestion modules.</li>
       <li>Used machine learning to find trading patterns and measure risk exposure. The probability models and performance attribution informed $100K+ in investment decisions.</li>
     </ul></div>
-  <div class="role"><b>Astronomy and Astrophotography Instructor</b>, Astroverse <span class="g">(contracted event sites, New Jersey), Feb 2024 to Oct 2025</span>
+  <div class="role" data-build><b>Astronomy and Astrophotography Instructor</b>, Astroverse <span class="g">(contracted event sites, New Jersey), Feb 2024 to Oct 2025</span>
     <ul>
       <li>Taught astrophotography and observation on telescope and computer-imaging systems, and led weekly observing sessions with the Morris Museum Astronomical Society.</li>
       <li>Ran statewide public viewing events drawing 200+ attendees.</li>
     </ul></div>
-  <div class="role"><b>Research Intern</b>, MIT Chemical Engineering <span class="g">(HIP-SAT Program, Michael Strano Lab, Cambridge, MA), Jun to Aug 2024</span>
+  <div class="role" data-build><b>Research Intern</b>, MIT Chemical Engineering <span class="g">(HIP-SAT Program, Michael Strano Lab, Cambridge, MA), Jun to Aug 2024</span>
     <ul>
       <li>Did experimental and computational research on a dual-catalyst methane and CO₂ fixation system for sustainable polymer synthesis and carbon sequestration, as 1 of 7 interns selected nationwide.</li>
       <li>Built Python data-processing and firmware pipelines to model catalyst efficiency; parameter tuning and numerical optimization raised production efficiency 25%, and the work fed into a paper.</li>
       <li>Stayed on past the summer to finish publication-level validation, and presented the results at an MIT Chemical Engineering symposium.</li>
     </ul></div>
 
-  <h2>at MIT</h2>
-  <div class="role"><b>AI Safety Fundamentals Fellow</b>, MIT AI Alignment (MAIA) <span class="g">(Cambridge, MA), Sep 2026 to present</span>
+  <h2 data-build>at MIT</h2>
+  <div class="role" data-build><b>AI Safety Fundamentals Fellow</b>, MIT AI Alignment (MAIA) <span class="g">(Cambridge, MA), Sep 2026 to present</span>
     <ul>
       <li>Selected for MAIA's AI Safety Fundamentals program, a structured course on alignment, interpretability and AI risk.</li>
       <li>Take part in a reading group on AI timelines and capabilities forecasting.</li>
     </ul></div>
-  <div class="role"><b>Organizer</b>, iQuHACK, MIT's Interdisciplinary Quantum Hackathon <span class="g">(Cambridge, MA), Sep 2026 to present</span>
+  <div class="role" data-build><b>Organizer</b>, iQuHACK, MIT's Interdisciplinary Quantum Hackathon <span class="g">(Cambridge, MA), Sep 2026 to present</span>
     <ul><li>Help organize MIT's annual quantum computing hackathon, which brings students from across the country together to build projects with industry and academic partners.</li></ul></div>
-  <div class="role"><b>Career Fair Sponsor Organizer</b>, MIT Energy and Climate Club <span class="g">(Cambridge, MA), Sep 2026 to present</span>
+  <div class="role" data-build><b>Career Fair Sponsor Organizer</b>, MIT Energy and Climate Club <span class="g">(Cambridge, MA), Sep 2026 to present</span>
     <ul><li>Recruit and coordinate corporate sponsors for the club's career fair, acting as the point of contact between companies and the organizing team.</li></ul></div>
 
-  <h2>why</h2>
-  <p>I started Numeraldo because the people who struggle most with numbers are rarely the people offered help with them.</p>
-  <p>The same instinct shows up in the rest of my work. In the Strano Lab I wrote the pipelines that made the catalyst data readable instead of waiting for someone else to. At a hedge fund I built the back-testing framework from scratch and learned quickly to ask how a backtest is lying before asking what it claims. At Numeraldo I still teach the weekly session myself. I study mathematics and artificial intelligence at MIT, and I'm looking for work where shipping the thing is part of the job.</p>
+  <h2 data-build>why</h2>
+  <p data-build>I started Numeraldo because the people who struggle most with numbers are rarely the people offered help with them.</p>
+  <p data-build>The same instinct shows up in the rest of my work. In the Strano Lab I wrote the pipelines that made the catalyst data readable instead of waiting for someone else to. At a hedge fund I built the back-testing framework from scratch and learned quickly to ask how a backtest is lying before asking what it claims. At Numeraldo I still teach the weekly session myself. I study mathematics and artificial intelligence at MIT, and I'm looking for work where shipping the thing is part of the job.</p>
 
-  <h2>education</h2>
-  <p><b>Massachusetts Institute of Technology</b> <span class="g">[2030]</span><br>B.S. candidate, Mathematics and Artificial Intelligence (Course 18 and Course 6-4). Cambridge, MA.</p>
-  <p><b>Stanford University Online High School</b> <span class="g">[2026]</span><br>3.97 GPA, 1580 SAT (800 M, 780 V), 36 ACT, 10 perfect AP scores. Redwood City, CA.</p>
-  <p><b>Y Combinator Startup School</b> <span class="g">[2026]</span><br>YC's program for early-stage founders.</p>
+  <h2 data-build>education</h2>
+  <p data-build><b>Massachusetts Institute of Technology</b> <span class="g">[2030]</span><br>B.S. candidate, Mathematics and Artificial Intelligence (Course 18 and Course 6-4). Cambridge, MA.</p>
+  <p data-build><b>Stanford University Online High School</b> <span class="g">[2026]</span><br>3.97 GPA, 1580 SAT (800 M, 780 V), 36 ACT, 10 perfect AP scores. Redwood City, CA.</p>
+  <p data-build><b>Y Combinator Startup School</b> <span class="g">[2026]</span><br>YC's program for early-stage founders.</p>
 
-  <h2>honors</h2>
-  <p><b>Gold Medal, USA Astronomy/Astrophysics Olympiad</b> <span class="g">[2025]</span><br>Top 5 nationally; Team USA at the International Olympiad on Astronomy and Astrophysics.</p>
-  <p><b>Gold Medal, US Congressional Award</b> <span class="g">[2026]</span><br>Congress's highest civilian honor for youth.</p>
-  <p><b>First Place, Traders@MIT Estimathon</b> <span class="g">[2026]</span><br>Estimation contest at MIT's annual trading conference.</p>
-  <p><b>First Place, Stanford OHS Science Bowl</b> <span class="g">[2024, 2025]</span><br>First in consecutive years; the 2024 field was approximately 390 students.</p>
-  <p><b>First Place, Messier Object Observation Challenge</b> <span class="g">[2025]</span><br>Observed 40 deep-sky objects from the Messier catalogue.</p>
+  <h2 data-build>honors</h2>
+  <p data-build><b>Gold Medal, USA Astronomy/Astrophysics Olympiad</b> <span class="g">[2025]</span><br>Top 5 nationally; Team USA at the International Olympiad on Astronomy and Astrophysics.</p>
+  <p data-build><b>Gold Medal, US Congressional Award</b> <span class="g">[2026]</span><br>Congress's highest civilian honor for youth.</p>
+  <p data-build><b>First Place, Traders@MIT Estimathon</b> <span class="g">[2026]</span><br>Estimation contest at MIT's annual trading conference.</p>
+  <p data-build><b>First Place, Stanford OHS Science Bowl</b> <span class="g">[2024, 2025]</span><br>First in consecutive years; the 2024 field was approximately 390 students.</p>
+  <p data-build><b>First Place, Messier Object Observation Challenge</b> <span class="g">[2025]</span><br>Observed 40 deep-sky objects from the Messier catalogue.</p>
 
-  <h2>skills</h2>
+  <h2 data-build>skills</h2>
   <dl class="dl">
     <dt>languages</dt><dd>Python, Java, C/C++, JavaScript, MATLAB, R</dd>
     <dt>ml, data</dt><dd>NumPy, pandas, scikit-learn, PyTorch, TensorFlow; regression, forecasting, back-testing</dd>
     <dt>tools</dt><dd>Git/GitHub, Jupyter, SQL, Linux/CLI, LaTeX</dd>
   </dl>
 
-  <h2>coursework</h2>
+  <h2 data-build>coursework</h2>
   <dl class="dl">
     <dt>MIT</dt><dd>18.701 Abstract Algebra I; 18.C20 Computational Problem Solving &amp; Software Construction; 6.1010 Advanced Python Programming &amp; Algorithmic Techniques</dd>
     <dt>university</dt><dd>Linear Algebra; Differential Equations; Multivariable Calculus; Number Theory (TA); Logic (TA)</dd>
@@ -227,8 +257,8 @@
   </dl>
   <p class="g">University-level, electives and AP courses taken at Stanford OHS.</p>
 
-  <h2 id="contact">contact</h2>
-  <p>Looking for work in quantitative research, ML, and software. Say hello at <a href="mailto:rohansky@mit.edu">rohansky@mit.edu</a>.</p>
+  <h2 data-build id="contact">contact</h2>
+  <p data-build>Looking for work in quantitative research, ML, and software. Say hello at <a href="mailto:rohansky@mit.edu">rohansky@mit.edu</a>.</p>
 </main>
 <footer>© <span id="yr">2026</span> Rohan Raghu. Set in IBM Plex Mono. The drawing is the <a href="https://en.wikipedia.org/wiki/Lorenz_system" target="_blank" rel="noopener">Lorenz system</a>.</footer>
 </div>
@@ -463,6 +493,96 @@ document.getElementById("yr").textContent = new Date().getFullYear();
   var note0 = document.getElementById("lz-motion");
   if (note0) note0.hidden = !still;
   resize();
+})();
+
+(function () {
+  "use strict";
+  var root = document.documentElement;
+  if (!root.classList.contains("building")) return;
+
+  var all = [].slice.call(document.querySelectorAll("[data-build]"));
+  if (!all.length || !document.body) { root.classList.remove("building"); return; }
+
+  var vh = window.innerHeight, vw = window.innerWidth;
+  var queue = all.filter(function (m) {
+    var r = m.getBoundingClientRect();
+    return r.bottom > 4 && r.top < vh - 4 && r.right > 0 && r.left < vw && r.width > 10 && r.height > 8;
+  });
+  if (!queue.length) { root.classList.remove("building"); return; }
+
+  var ARROW = '<svg width="21" height="25" viewBox="0 0 14 17" aria-hidden="true">'
+            + '<path d="M1 1l11.2 7-5 1.2L4.6 15z"/></svg>';
+  var layer = document.createElement("div");
+  layer.className = "build";
+  layer.setAttribute("aria-hidden", "true");
+
+  var K = Math.min(6, queue.length), crews = [], i;
+  for (i = 0; i < K; i++) {
+    var n = i + 1;
+    var box = document.createElement("div"); box.className = "box b" + n;
+    var dim = document.createElement("div"); dim.className = "dim d" + n;
+    var cur = document.createElement("div"); cur.className = "cur c" + n; cur.innerHTML = ARROW;
+    layer.appendChild(box); layer.appendChild(dim); layer.appendChild(cur);
+    crews.push({ cur: cur, box: box, dim: dim });
+  }
+  document.body.appendChild(layer);
+
+  var STEP = 480, done = false, timers = [];
+
+  function finish() {
+    if (done) return;
+    done = true;
+    timers.forEach(clearTimeout);
+    all.forEach(function (m) { m.style.opacity = ""; m.style.transform = ""; });
+    root.classList.remove("building");
+    layer.style.opacity = "0";
+    setTimeout(function () {
+      if (layer.parentNode) layer.parentNode.removeChild(layer);
+    }, 280);
+  }
+
+  ["pointerdown", "keydown", "wheel", "touchstart"].forEach(function (ev) {
+    window.addEventListener(ev, finish, { once: true, passive: true });
+  });
+
+  function visit(crew, el, delay) {
+    timers.push(setTimeout(function () {
+      if (done) return;
+      var r = el.getBoundingClientRect(), b = crew.box, d = crew.dim;
+      crew.cur.style.transform = "translate3d(" + (r.left - 4) + "px," + (r.top - 6) + "px,0)";
+      crew.cur.style.opacity = "1";
+      b.style.left = r.left + "px"; b.style.top = r.top + "px";
+      b.style.width = r.width + "px"; b.style.height = r.height + "px";
+      b.style.transition = "none"; b.style.clipPath = "inset(0 100% 100% 0)";
+      void b.offsetWidth;
+      b.style.transition = "";
+      timers.push(setTimeout(function () {
+        if (done) return;
+        b.style.opacity = "1"; b.style.clipPath = "inset(0)";
+        d.textContent = Math.round(r.width) + " x " + Math.round(r.height);
+        d.style.left = r.left + "px";
+        d.style.top = (r.top > 20 ? r.top - 15 : r.bottom + 3) + "px";
+        d.style.opacity = "1";
+      }, 150));
+      timers.push(setTimeout(function () {
+        if (done) return;
+        el.style.opacity = "1"; el.style.transform = "none";
+      }, 290));
+      timers.push(setTimeout(function () {
+        if (done) return;
+        b.style.opacity = "0"; d.style.opacity = "0";
+      }, 420));
+    }, delay));
+  }
+
+  var last = 0;
+  queue.forEach(function (el, idx) {
+    var crew = idx % K, delay = crew * 65 + Math.floor(idx / K) * STEP;
+    if (delay > last) last = delay;
+    visit(crews[crew], el, delay);
+  });
+
+  timers.push(setTimeout(finish, last + 760));
 })();
 </script>
 </body>
