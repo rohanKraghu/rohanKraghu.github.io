@@ -4,7 +4,7 @@ A static personal site. No build step, no dependencies, no framework: the
 files here are served exactly as they are.
 
 ```
-index.html                  Portfolio. Professional mode (Work gallery, Experience, About) and Personal mode (#personal).
+index.html                  Portfolio. One page: attractor and links on the left, everything else in one column (#personal is the photo section).
 robots.txt, sitemap.xml     For search engines. Add new top-level pages to sitemap.xml
 sitemap.txt                 and sitemap.txt (a plain-text copy Search Console reads more easily).
 assets/                     Images and documents linked from the portfolio.
