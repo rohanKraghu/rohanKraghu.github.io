@@ -67,6 +67,14 @@
   h2{font-size:14px;font-weight:400;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:4px;margin:40px 0 12px}
   h2:first-child{margin-top:0}
   main p{margin:0 0 12px}
+  details>summary{list-style:none;cursor:pointer}
+  details>summary::-webkit-details-marker{display:none}
+  details h2{display:flex;justify-content:space-between;margin:20px 0 12px}
+  details h2::after{content:"+"}
+  details[open] h2::after{content:"\2212"}
+  details[open]{margin-bottom:28px}
+  summary:hover h2{color:var(--ink)}
+  summary:focus-visible{outline:1.5px solid var(--ink);outline-offset:3px}
   .item{margin:0 0 16px}
   .item .t{font-weight:600}
   .meta{color:var(--muted)}
@@ -155,7 +163,7 @@
   <h2 data-build id="about">about</h2>
   <p data-build>I'm interested in the moment a number stops being noise and becomes a decision. Most of what I build is about getting from one to the other, whether it is a catalyst model, a market forecast, or somebody's first bank account.</p>
   <p data-build>Outside work it is mostly cards and dark skies. I practice card magic (I play poker too, and never mix the two), photograph the night sky, and once logged 40 Messier objects from a park path. I've skied and practiced karate since I was 5, and lately I've been hiking before sunrise and cubing: sub-30 on the 3x3, sub-10 on the Pyraminx.</p>
-  <h2 data-build id="work">projects</h2>
+  <details id="work"><summary><h2 data-build>projects</h2></summary>
   <div class="item" data-build><span class="t">Countersign</span>. A security layer for AI agents that handle money. It scans what an agent reads for hidden instructions, then checks what the agent does next, so a doctored invoice cannot quietly redirect a payment. <a href="countersign/">project and progress</a>
     <div class="meta">[in development, since 2026] Python, PyTorch, ONNX, FastAPI</div></div>
   <div class="item" data-build><span class="t">Numeraldo</span>. The numeracy and financial literacy nonprofit I founded and still run. I incorporated the 501(c)(3), wrote the curriculum, built the partnerships, and teach the weekly session myself. <a href="https://numeraldo.org">numeraldo.org</a>
@@ -172,8 +180,8 @@
     <div class="meta">[live, NASA Space Apps 2026] Python, JavaScript, JPL DE440, LRO LOLA</div></div>
   <div class="item" data-build><span class="t">Slopify</span>. A parody store builder. Type any vague idea and it invents a brand, six products, a markup of a few hundred percent and a countdown timer that never ends. Every store is rebuilt from its link, so anyone you send it to sees the same one. <a href="slopify/">open a store</a>
     <div class="meta">[live, for fun] HTML, CSS, JavaScript, Canvas</div></div>
-
-  <h2 data-build id="experience">experience</h2>
+  </details>
+  <details id="experience"><summary><h2 data-build>experience</h2></summary>
   <div class="role" data-build><b>Incoming Intern</b>, Rox <span class="g">(4 weeks), starting Jan 2027</span>
     <ul>
       <li><b>Agent orchestration and modularization:</b> transitioning task execution from rigid, hand-coded subagents to a unified architecture where a primary agent delegates complex workflows to general-purpose subagents equipped with modular skills.</li>
@@ -213,8 +221,8 @@
       <li>Built Python data-processing and firmware pipelines to model catalyst efficiency; parameter tuning and numerical optimization raised production efficiency 25%, and the work fed into a paper.</li>
       <li>Stayed on past the summer to finish publication-level validation, and presented the results at an MIT Chemical Engineering symposium.</li>
     </ul></div>
-
-  <h2 data-build>at MIT</h2>
+  </details>
+  <details><summary><h2 data-build>at MIT</h2></summary>
   <div class="role" data-build><b>AI Safety Fundamentals Fellow</b>, MIT AI Alignment (MAIA) <span class="g">(Cambridge, MA), Sep 2026 to present</span>
     <ul>
       <li>Selected for MAIA's AI Safety Fundamentals program, a structured course on alignment, interpretability and AI risk.</li>
@@ -224,31 +232,31 @@
     <ul><li>Help organize MIT's annual quantum computing hackathon, which brings students from across the country together to build projects with industry and academic partners.</li></ul></div>
   <div class="role" data-build><b>Career Fair Sponsor Organizer</b>, MIT Energy and Climate Club <span class="g">(Cambridge, MA), Sep 2026 to present</span>
     <ul><li>Recruit and coordinate corporate sponsors for the club's career fair, acting as the point of contact between companies and the organizing team.</li></ul></div>
-
-  <h2 data-build>why</h2>
+  </details>
+  <details><summary><h2 data-build>why</h2></summary>
   <p data-build>I started Numeraldo because the people who struggle most with numbers are rarely the people offered help with them.</p>
   <p data-build>The same instinct shows up in the rest of my work. In the Strano Lab I wrote the pipelines that made the catalyst data readable instead of waiting for someone else to. At a hedge fund I built the back-testing framework from scratch and learned quickly to ask how a backtest is lying before asking what it claims. At Numeraldo I still teach the weekly session myself. I study mathematics and artificial intelligence at MIT, and I'm looking for work where shipping the thing is part of the job.</p>
-
-  <h2 data-build>education</h2>
+  </details>
+  <details><summary><h2 data-build>education</h2></summary>
   <p data-build><b>Massachusetts Institute of Technology</b> <span class="g">[2030]</span><br>B.S. candidate, Mathematics and Artificial Intelligence (Course 18 and Course 6-4). Cambridge, MA.</p>
   <p data-build><b>Stanford University Online High School</b> <span class="g">[2026]</span><br>3.97 GPA, 1580 SAT (800 M, 780 V), 36 ACT, 10 perfect AP scores. Redwood City, CA.</p>
   <p data-build><b>Y Combinator Startup School</b> <span class="g">[2026]</span><br>YC's program for early-stage founders.</p>
-
-  <h2 data-build>honors</h2>
+  </details>
+  <details><summary><h2 data-build>honors</h2></summary>
   <p data-build><b>Gold Medal, USA Astronomy/Astrophysics Olympiad</b> <span class="g">[2025]</span><br>Top 5 nationally; Team USA at the International Olympiad on Astronomy and Astrophysics.</p>
   <p data-build><b>Gold Medal, US Congressional Award</b> <span class="g">[2026]</span><br>Congress's highest civilian honor for youth.</p>
   <p data-build><b>First Place, Traders@MIT Estimathon</b> <span class="g">[2026]</span><br>Estimation contest at MIT's annual trading conference.</p>
   <p data-build><b>First Place, Stanford OHS Science Bowl</b> <span class="g">[2024, 2025]</span><br>First in consecutive years; the 2024 field was approximately 390 students.</p>
   <p data-build><b>First Place, Messier Object Observation Challenge</b> <span class="g">[2025]</span><br>Observed 40 deep-sky objects from the Messier catalogue.</p>
-
-  <h2 data-build>skills</h2>
+  </details>
+  <details><summary><h2 data-build>skills</h2></summary>
   <dl class="dl">
     <dt>languages</dt><dd>Python, Java, C/C++, JavaScript, MATLAB, R</dd>
     <dt>ml, data</dt><dd>NumPy, pandas, scikit-learn, PyTorch, TensorFlow; regression, forecasting, back-testing</dd>
     <dt>tools</dt><dd>Git/GitHub, Jupyter, SQL, Linux/CLI, LaTeX</dd>
   </dl>
-
-  <h2 data-build>coursework</h2>
+  </details>
+  <details><summary><h2 data-build>coursework</h2></summary>
   <dl class="dl">
     <dt>MIT</dt><dd>18.701 Abstract Algebra I; 18.C20 Computational Problem Solving &amp; Software Construction; 6.1010 Advanced Python Programming &amp; Algorithmic Techniques</dd>
     <dt>university</dt><dd>Linear Algebra; Differential Equations; Multivariable Calculus; Number Theory (TA); Logic (TA)</dd>
@@ -256,14 +264,19 @@
     <dt>AP</dt><dd>Calculus BC (TA); Statistics (TA); Physics C: Mechanics; Physics C: Electricity &amp; Magnetism; Chemistry (TA); Microeconomics (TA)</dd>
   </dl>
   <p class="g">University-level, electives and AP courses taken at Stanford OHS.</p>
-
-  <h2 data-build id="contact">contact</h2>
+  </details>
+  <details id="contact"><summary><h2 data-build>contact</h2></summary>
   <p data-build>Looking for work in quantitative research, ML, and software. Say hello at <a href="mailto:rohansky@mit.edu">rohansky@mit.edu</a>.</p>
+  </details>
 </main>
 <footer>© <span id="yr">2026</span> Rohan Raghu. Set in IBM Plex Mono. The drawing is the <a href="https://en.wikipedia.org/wiki/Lorenz_system" target="_blank" rel="noopener">Lorenz system</a>.</footer>
 </div>
 <script>
 document.getElementById("yr").textContent = new Date().getFullYear();
+
+// Open a collapsed section when a link or the address bar points at it.
+function openFromHash(){var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView();}}
+openFromHash();window.addEventListener("hashchange",openFromHash);
 (function () {
   "use strict";
 
