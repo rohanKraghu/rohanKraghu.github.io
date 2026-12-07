@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <meta name="description" content="Rohan Raghu. Mathematics and artificial intelligence at MIT. Quantitative research, machine learning, and a numeracy nonprofit reaching 1,000+ people.">
 <meta property="og:title" content="Rohan Raghu">
@@ -15,8 +15,8 @@
 <meta property="og:image:alt" content="The Lorenz attractor, drawn in rust on a cream background.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://rohankraghu.github.io/assets/og.png">
-<meta name="theme-color" content="#F3F1EC" media="(prefers-color-scheme:light)">
-<meta name="theme-color" content="#121009" media="(prefers-color-scheme:dark)">
+<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#131313" media="(prefers-color-scheme:dark)">
 <link rel="canonical" href="https://rohankraghu.github.io/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.png" sizes="192x192" type="image/png">
@@ -27,446 +27,68 @@
 {"@context":"https://schema.org","@type":"Person","name":"Rohan Raghu","alternateName":"Rohan K. Raghu","url":"https://rohankraghu.github.io/","description":"Mathematics and artificial intelligence at MIT. Quantitative research, machine learning, and a numeracy nonprofit.","affiliation":{"@type":"CollegeOrUniversity","name":"Massachusetts Institute of Technology"},"sameAs":["https://www.linkedin.com/in/rohan-raghu/","https://github.com/rohanKraghu"]}
 </script>
 <script>(function(e){var c="js";try{if(!matchMedia("(prefers-reduced-motion:reduce)").matches){c+=" building";setTimeout(function(){e.classList.remove("building")},4000)}}catch(x){}e.className=c})(document.documentElement)</script>
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f%5B%5D=ranade@500,700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap">
 <style>
-
-  :root{
-    --paper:#F3F1EC;
-    --ink:#16130F;
-    --muted:#6E675C;
-    --line:#DCD6CB;
-    --accent:#8A4B2A;
-
-    --display:"Ranade","Helvetica Neue",Helvetica,Arial,sans-serif;
-    --body:"Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
-
-    --gut:clamp(22px,5vw,64px);
-    --wrap:1600px;
-
-    --lz-veil:.72;
-  }
-  @media (prefers-color-scheme:dark){
-    :root:not([data-theme="light"]){
-      --paper:#121009;--ink:#EBE7DF;--muted:#948D80;--line:#2A251D;--accent:#CE8F63;
-      --lz-veil:.56;
-    }
-  }
-  :root[data-theme="dark"]{
-    --paper:#121009;--ink:#EBE7DF;--muted:#948D80;--line:#2A251D;--accent:#CE8F63;
-    --lz-veil:.56;
-  }
-
+  :root{--paper:#FAFAF8;--ink:#222;--muted:#888;--line:#E2E2DE;--accent:#222;
+    --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  @media (prefers-color-scheme:dark){:root{--paper:#131313;--ink:#DDD;--muted:#8A8A8A;--line:#2A2A2A;--accent:#DDD}}
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);
-    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.025em;line-height:1.06}
-  p{margin:0}
-  a{color:inherit;text-decoration:none}
-  ul{margin:0;padding:0;list-style:none}
-  .wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gut)}
-
-  .lbl{font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-  .num{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--accent)}
-  .skip{position:absolute;left:-9999px;background:var(--ink);color:var(--paper);padding:12px 18px;z-index:99;font-size:13px}
+  body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.7 var(--mono)}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:1.5px solid var(--ink);outline-offset:3px}
+  .skip{position:absolute;left:-9999px;background:var(--ink);color:var(--paper);padding:10px 14px;z-index:9}
   .skip:focus{left:10px;top:10px}
-  a:focus-visible,button:focus-visible{outline:1.5px solid var(--accent);outline-offset:4px}
+  .g{color:var(--muted)}
+  b{font-weight:600}
 
-  .top{border-bottom:1px solid var(--line)}
-  .top .wrap{display:flex;align-items:center;gap:20px;padding-block:16px}
-  .top .me{font-family:var(--display);font-weight:700;font-size:18px;letter-spacing:-.02em;margin-right:auto;white-space:nowrap}
-  .top a.mail{font-size:13.5px;font-weight:500;border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .15s,border-color .15s}
-  .top a.mail:hover{color:var(--accent);border-bottom-color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:64px 24px 48px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:56px}
+  aside{position:sticky;top:40px;align-self:start}
+  .art{position:relative;width:200px;height:200px;margin:0 0 16px -6px}
+  .art canvas{position:absolute;inset:0;width:100%;height:100%}
+  h1{font-size:14px;font-weight:600;margin:0}
+  .links{margin:20px 0 0;padding:0;list-style:none}
+  .links a{text-decoration:none}
+  .links a:hover{text-decoration:underline}
 
-  .hero{padding-block:clamp(18px,2.4vw,30px) clamp(40px,6vw,72px)}
-  .hero-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(18px,2.4vw,34px) 24px;align-items:start}
-  .hero .lede{grid-column:1 / 7}
-  h1.tag{
-    font-size:clamp(35px,6.2vw,78px);
-    line-height:1.0;letter-spacing:-.035em;margin-top:14px;
-  }
-  .hero .stand{
-    margin-top:clamp(22px,2.6vw,32px);max-width:48ch;
-    font-size:clamp(16px,1.42vw,18.5px);color:var(--muted);line-height:1.58;
-  }
-  .hero .meta{grid-column:11 / 13;display:flex;flex-direction:column;gap:7px;padding-top:2px}
-  .hero .meta a{font-size:14px;font-weight:500;border-bottom:1px solid var(--line);padding-bottom:2px;align-self:flex-start;transition:color .15s,border-color .15s}
-  .hero .meta a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-  .hero .where{font-size:13px;color:var(--muted);margin-bottom:6px;line-height:1.5}
+  .lz-btn{appearance:none;background:none;border:0;padding:0;margin-top:20px;font:inherit;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+  .lz-btn:hover{color:var(--ink)}
+  .lz-panel{margin-top:20px;font-size:12px}
+  .lz-eq{margin:0 0 12px;color:var(--muted)}
+  .lz-eq span{display:block}
+  .lz-ctl{margin:0 0 8px}
+  .lz-ctl .k{display:flex;justify-content:space-between}
+  .lz-ctl input{width:100%;margin:2px 0 0;accent-color:var(--ink)}
+  .lz-note{color:var(--muted);margin:8px 0 0}
+  .lz-panel .lz-btn{margin-top:6px}
 
-  .tabbar{position:sticky;top:0;z-index:20;display:block;background:var(--paper);border-block:1px solid var(--line)}
-  .tabs{display:flex;gap:clamp(18px,3vw,42px);overflow-x:auto;scrollbar-width:none}
-  .tabs::-webkit-scrollbar{display:none}
-  .tabs button{
-    appearance:none;background:none;border:0;cursor:pointer;color:var(--muted);
-    font-family:var(--display);font-weight:700;font-size:clamp(15px,1.5vw,18px);
-    letter-spacing:-.015em;padding:17px 0 15px;white-space:nowrap;
-    border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .15s;
-  }
-  .tabs button:hover{color:var(--ink)}
-  .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+  h2{font-size:14px;font-weight:400;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:4px;margin:40px 0 12px}
+  h2:first-child{margin-top:0}
+  main p{margin:0 0 12px}
+  .item{margin:0 0 16px}
+  .item .t{font-weight:600}
+  .meta{color:var(--muted)}
+  .subs{margin:4px 0 0;padding-left:2ch;list-style:none}
+  .subs li:before{content:"- ";color:var(--muted)}
+  .role{margin:0 0 20px}
+  .role ul{margin:4px 0 0;padding-left:2ch;list-style:none}
+  .role li{margin:0 0 4px;text-indent:-2ch;padding-left:2ch}
+  .role li:before{content:"- ";color:var(--muted)}
+  .dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0 0 12px}
+  .dl dt{color:var(--muted)}
+  .dl dd{margin:0}
+  .photos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 16px}
+  .photos img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+  footer{grid-column:2;color:var(--muted);font-size:12px}
 
-  .panel{padding-block:clamp(30px,3.6vw,52px) clamp(44px,6vw,84px)}
-  .panel:focus{outline:none}
-  .intro{display:grid;grid-template-columns:repeat(12,1fr);gap:16px 24px;margin-bottom:clamp(32px,4.5vw,56px)}
-  .intro .lbl{grid-column:1 / 4;padding-top:7px}
-
-  .intro.bare{margin-bottom:clamp(18px,2.2vw,28px)}
-  .intro.bare.later{margin-top:clamp(36px,4.4vw,58px)}
-  .intro h2{grid-column:4 / 11;font-size:clamp(23px,3.2vw,38px)}
-  .intro p{grid-column:4 / 10;color:var(--muted);margin-top:13px;max-width:52ch}
-
-  .item{
-    display:grid;grid-template-columns:repeat(12,1fr);gap:10px 24px;
-    padding-block:clamp(26px,3.2vw,42px);border-bottom:1px solid var(--line);align-items:start;
-  }
-  a.item{transition:background-color .2s}
-  a.item:hover{background:color-mix(in srgb,var(--ink) 3.5%,transparent)}
-  .item .rail{grid-column:1 / 4;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
-  .item .rail .idx{padding-top:6px}
-  .item .main{grid-column:4 / 10}
-  .item .aside{grid-column:10 / 13;display:flex;flex-direction:column;gap:9px;padding-top:6px}
-  .item h3{font-size:clamp(21px,2.5vw,31px)}
-  .item .desc{margin-top:13px;color:var(--muted);max-width:46ch;font-size:15.5px}
-  .item .stack{font-size:13px;color:var(--muted);line-height:1.5}
-  .item .status{display:flex;align-items:center;gap:8px}
-  .item .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);flex:none}
-  .item .go{font-size:13px;font-weight:500;color:var(--accent);margin-top:16px;display:inline-block;border-bottom:1px solid transparent;padding-bottom:1px}
-  a.item:hover .go{border-bottom-color:var(--accent)}
-
-  .shot{
-    width:100%;aspect-ratio:3 / 2;overflow:hidden;
-    border:1px solid var(--line);
-    background:color-mix(in srgb,var(--ink) 2.5%,transparent);
-    transition:border-color .2s;
-  }
-  .shot img,.shot svg{display:block;width:100%;height:100%}
-  .shot svg.ledger text{font-family:var(--body);dominant-baseline:middle}
-  .shot svg.ledger .l{font-size:9px;font-weight:600;letter-spacing:.1em;
-    text-transform:uppercase;fill:var(--muted)}
-  .shot svg.ledger .v,.shot svg.ledger .t{font-size:13px;font-weight:500;
-    font-variant-numeric:tabular-nums;text-anchor:end;fill:var(--ink)}
-  .shot svg.ledger .t{font-weight:600;fill:var(--accent)}
-  .shot img{object-fit:cover}
-  .shot img.dk{display:none}
-  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .shot img.lt{display:none}:root:not([data-theme="light"]) .shot img.dk{display:block}}
-  :root[data-theme="dark"] .shot img.lt{display:none}:root[data-theme="dark"] .shot img.dk{display:block}
-  a.item:hover .shot{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
-
-  .role{display:grid;grid-template-columns:repeat(12,1fr);gap:12px 24px;padding-block:clamp(26px,3.2vw,42px);border-bottom:1px solid var(--line)}
-  .role:first-child{border-top:1px solid var(--line)}
-  .role .when{grid-column:1 / 4;font-size:13px;color:var(--muted);padding-top:8px;line-height:1.45}
-  .role .body{grid-column:4 / 12}
-  .role h3{font-size:clamp(19px,2.2vw,27px)}
-  .role .org{font-size:14px;color:var(--muted);margin-top:7px}
-  .role ul{margin-top:17px;display:flex;flex-direction:column;gap:11px;max-width:64ch}
-  .role li{padding-left:22px;position:relative;color:var(--muted);font-size:15.5px}
-  .role li::before{content:"";position:absolute;left:0;top:11px;width:11px;height:1px;background:var(--accent)}
-  .role li b{color:var(--ink);font-weight:600}
-
-  .bio{display:grid;grid-template-columns:repeat(12,1fr);gap:16px 24px}
-  .bio .lbl{grid-column:1 / 4;padding-top:7px}
-  .bio .text{grid-column:4 / 11}
-  .bio .big{font-family:var(--display);font-weight:700;font-size:clamp(20px,2.5vw,29px);line-height:1.28;letter-spacing:-.025em}
-  .bio .body-copy{margin-top:22px;font-size:16.5px;line-height:1.66;color:var(--muted)}
-  .details{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(32px,4vw,52px) 24px;margin-top:clamp(52px,6.5vw,88px)}
-  .col-a{grid-column:1 / 5}.col-b{grid-column:5 / 9}.col-c{grid-column:9 / 13}
-  .details .lbl{display:block;padding-bottom:13px;border-bottom:1px solid var(--line)}
-  .details dl{margin:0}
-  .details .d{padding-block:14px;border-bottom:1px solid var(--line)}
-  .details .d:last-child{border-bottom:0}
-  .details dt{
-    display:flex;justify-content:space-between;align-items:baseline;gap:14px;
-    font-size:15.5px;font-weight:500;line-height:1.4;
-  }
-  .details dd{margin:5px 0 0;font-size:13.5px;color:var(--muted);line-height:1.5}
-  .details .yr{flex:none;font-size:12px;font-weight:400;color:var(--muted);font-variant-numeric:tabular-nums}
-
-  .courses{margin-top:clamp(34px,4vw,52px)}
-  .courses .lbl.sub{margin-top:26px}
-  .courselist{display:flex;flex-direction:column}
-  .courselist li{
-    display:grid;grid-template-columns:58px 1fr;gap:10px;align-items:baseline;
-    padding-block:11px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4;
-  }
-  .courselist li:last-child{border-bottom:0}
-  .courselist.plain li{display:block}
-  .courselist .cn{
-    font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.04em;
-    color:var(--accent);font-variant-numeric:tabular-nums;
-  }
-  .courselist .ta{font-size:11.5px;font-weight:600;color:var(--accent);margin-left:7px;white-space:nowrap}
-  .courselist .paper{
-    display:block;width:fit-content;margin-top:5px;font-size:13px;color:var(--accent);
-    border-bottom:1px solid transparent;padding-bottom:1px;transition:border-color .15s;
-  }
-  .courselist .paper:hover{border-bottom-color:var(--accent)}
-
-  footer.site{border-top:1px solid var(--line);padding-block:clamp(48px,6vw,84px) 40px}
-  .cta{margin-top:22px;font-family:var(--display);font-weight:700;font-size:clamp(24px,4.4vw,52px);line-height:1.08;letter-spacing:-.03em;max-width:20ch}
-  .cta a{color:var(--accent);border-bottom:2px solid transparent;transition:border-color .15s}
-  .cta a:hover{border-bottom-color:var(--accent)}
-  .foot-rows{display:grid;grid-template-columns:repeat(12,1fr);gap:16px 24px;margin-top:clamp(40px,5vw,64px)}
-  .foot-rows .c{grid-column:span 3;display:flex;flex-direction:column;gap:6px}
-  .foot-rows .c a{font-size:14.5px;font-weight:500;border-bottom:1px solid var(--line);align-self:flex-start;padding-bottom:1px;transition:color .15s,border-color .15s}
-  .foot-rows .c a:hover{color:var(--accent);border-bottom-color:var(--accent)}
-  .colophon{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:clamp(40px,5vw,64px);padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
-
-  .hero-art{
-    grid-column:7 / 11;position:relative;align-self:stretch;
-    min-height:clamp(230px,21vw,340px);
-  }
-  #lorenz{
-    position:absolute;inset:0;width:100%;height:100%;
-    pointer-events:none;opacity:var(--lz-veil);
-    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 9%,#000 91%,transparent 100%);
-            mask-image:linear-gradient(180deg,transparent 0,#000 9%,#000 91%,transparent 100%);
-  }
-
-  .lz-cap{margin-top:18px;font-size:13px;line-height:1.55;color:var(--muted);max-width:62ch}
-  .lz-cap b{font-weight:600;color:var(--ink)}
-  .lz-btn{
-    appearance:none;-webkit-appearance:none;background:none;border:0;cursor:pointer;
-    font-family:var(--body);font-size:10.5px;font-weight:600;letter-spacing:.18em;
-    text-transform:uppercase;color:var(--muted);white-space:nowrap;
-    padding:0 0 2px;border-bottom:1px solid var(--line);
-    transition:color .15s,border-color .15s;
-  }
-  .hero .meta{align-self:stretch}
-  .hero .meta .lz-btn{align-self:flex-start;margin-top:auto}
-  .hero .meta .lz-panel{margin-top:auto}
-  .lz-btn:hover{color:var(--accent);border-bottom-color:var(--accent)}
-  #lz-toggle{font-size:20px;padding:12px 0 4px;border-bottom-width:2px}
-
-  .lz-panel{margin-top:10px;padding-top:14px;border-top:1px solid var(--line)}
-  .lz-panel .lz-grid{grid-template-columns:1fr;gap:12px}
-  .lz-panel .lz-eq span{display:block;margin:0 0 2px}
-  .lz-eq{font-size:12.5px;color:var(--muted);margin-bottom:18px;font-variant-numeric:tabular-nums}
-  .lz-eq span{display:inline-block;margin-right:26px;white-space:nowrap}
-  .lz-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px 32px;max-width:1080px}
-  .lz-ctl{display:flex;flex-direction:column;gap:7px}
-  .lz-ctl .k{
-    display:flex;justify-content:space-between;align-items:baseline;gap:10px;
-    font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
-  }
-
-  .lz-ctl .k i{font-style:normal;text-transform:none;font-size:12px;letter-spacing:0}
-  .lz-ctl output{
-    font-size:12px;font-weight:500;letter-spacing:0;text-transform:none;
-    color:var(--accent);font-variant-numeric:tabular-nums;
-  }
-  .lz-ctl input[type=range]{width:100%;margin:0;cursor:pointer;accent-color:var(--accent)}
-  .lz-note{margin-top:16px;font-size:12px;color:var(--muted)}
-  .lz-panel .lz-btn{margin-top:16px}
-
-  html:not(.js) .lz-cap,html:not(.js) #lz-toggle,html:not(.js) .hero-art{display:none}
-
-  @media (max-width:1000px){
-    .hero .lede{grid-column:1 / 10}
-    .hero-art{grid-column:1 / 13;min-height:clamp(260px,34vw,380px)}
-    .hero .meta{grid-column:1 / 13;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:8px 26px;padding-top:0}
-    .hero .where{width:100%;margin-bottom:0}
-    #lz-toggle{font-size:14px;font-weight:500;letter-spacing:0;text-transform:none;line-height:inherit;color:var(--ink);padding:0 0 2px;border-bottom-width:1px}
-    #lz-toggle:hover{color:var(--accent)}
-    .lz-panel{width:100%}
-    .lz-panel .lz-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px}
-    .intro h2,.intro p{grid-column:4 / 13}
-    .item .main{grid-column:4 / 13}
-    .item .aside{
-      grid-column:4 / 13;flex-direction:row;flex-wrap:wrap;
-      gap:8px 22px;margin-top:14px;padding-top:0;
-    }
-    .role .body{grid-column:4 / 13}
-    .bio .lbl,.bio .text{grid-column:4 / 13}
-
-    .details{grid-template-columns:repeat(2,1fr)}
-    .col-a{grid-column:1;grid-row:1}
-    .col-c{grid-column:1;grid-row:2}
-    .col-b{grid-column:2;grid-row:1 / span 2}
-    .foot-rows .c{grid-column:span 4}
-  }
-  @media (max-width:680px){
-    body{font-size:15.5px}
-    .intro .lbl,.intro h2,.intro p{grid-column:1 / 13}
-    .hero-art{min-height:clamp(230px,56vw,320px)}
-    .item{gap:6px}
-    .item .rail,.item .main,.item .aside{grid-column:1 / 13}
-    .item .rail .idx{padding-top:0}
-    .role .when,.role .body{grid-column:1 / 13}
-    .role .when{padding-top:0}
-    .bio .lbl,.bio .text{grid-column:1 / 13}
-    .details{grid-template-columns:1fr}
-    .col-a,.col-b,.col-c{grid-column:1;grid-row:auto}
-    .foot-rows .c{grid-column:span 6}
-    .lz-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  }
-
-  .mode{position:relative;display:flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:var(--paper)}
-  .mode .spr{
-    position:absolute;left:50%;top:50%;width:280px;height:104px;translate:-50% -50%;
-    pointer-events:none;overflow:visible;opacity:0;
-  }
-  .mode.pop{animation:mode-pop .6s cubic-bezier(.3,1.6,.5,1)}
-  .mode.pop .spr{animation:mode-spr .8s ease-out}
-  @keyframes mode-pop{0%{transform:scale(1)}35%{transform:scale(1.12)}100%{transform:scale(1)}}
-  @keyframes mode-spr{0%{opacity:1;scale:.75}100%{opacity:0;scale:1.2}}
-  @media (prefers-reduced-motion:reduce){.mode.pop,.mode.pop .spr{animation:none}}
-  .mode button{
-    appearance:none;background:none;border:0;cursor:pointer;color:var(--muted);
-    font-family:var(--body);font-size:12.5px;font-weight:500;padding:4px 12px;border-radius:999px;
-    transition:color .15s,background-color .15s;
-  }
-  .mode button:hover{color:var(--ink)}
-  .mode button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-  html:not(.js) .mode{display:none}
-
-  .gallery{position:relative}
-  .work{
-    display:flex;gap:clamp(16px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;
-    scroll-behavior:smooth;overscroll-behavior-x:contain;padding-bottom:18px;
-    scrollbar-width:thin;scrollbar-color:var(--line) transparent;
-  }
-  .work .item{
-    flex:0 0 clamp(280px,31%,460px);display:flex;flex-direction:column;gap:14px;
-    padding:0;border-bottom:0;scroll-snap-align:start;
-  }
-  .work .item .rail{flex-direction:column-reverse;gap:12px}
-  .work .item .rail .idx{padding-top:0}
-  .work .item .main{flex:1}
-  .work .item-link{display:flex;flex-direction:column;gap:14px;flex:1}
-  .item-link:hover .go{border-bottom-color:var(--accent)}
-  .item-link:hover .shot{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
-  .subs{display:flex;flex-direction:column;gap:2px}
-  .subs .lbl{margin-bottom:6px}
-  .sub{display:flex;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
-  .sub img{width:64px;height:43px;object-fit:cover;border:1px solid var(--line);flex:none}
-  .sub b{display:block;font-weight:500;font-size:14.5px;line-height:1.35;transition:color .15s}
-  .sub span span{font-size:13px;color:var(--muted)}
-  .sub:hover b{color:var(--accent)}
-  .work .item .aside{align-self:stretch}
-  .work .item .desc{font-size:15px}
-  .work .item .aside{flex-direction:column;padding-top:12px;border-top:1px solid var(--line);margin-top:0}
-  a.item:hover{background:none}
-  .gal-nav{display:flex;align-items:center;gap:10px;margin-bottom:clamp(16px,2vw,24px)}
-  .gal-nav .hint{font-size:13px;color:var(--muted);margin-right:auto}
-  .gal-nav button{
-    appearance:none;background:none;cursor:pointer;color:var(--ink);
-    width:38px;height:38px;border:1px solid var(--line);border-radius:50%;
-    font-size:16px;line-height:1;transition:border-color .15s,color .15s,opacity .15s;
-  }
-  .gal-nav button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
-  .gal-nav button:disabled{opacity:.35;cursor:default}
-  html:not(.js) .gal-nav button{display:none}
-
-  #personal{display:none}
-  html[data-mode="personal"] #personal{display:block}
-  html[data-mode="personal"] .hero,
-  html[data-mode="personal"] .tabbar,
-  html[data-mode="personal"] #panels{display:none}
-  .stage{
-    position:relative;height:clamp(460px,48vw,700px);margin-bottom:12px;
-    cursor:pointer;-webkit-tap-highlight-color:transparent;
-  }
-  .stage:focus-visible{outline:1.5px solid var(--accent);outline-offset:6px}
-  .float{
-    position:absolute;width:clamp(126px,13vw,200px);aspect-ratio:4 / 5;padding:10px 10px 0;
-    background:var(--paper);border:1px solid var(--line);translate:0 0;
-    display:flex;flex-direction:column;
-    box-shadow:0 14px 30px -18px color-mix(in srgb,var(--ink) 30%,transparent);
-    filter:blur(1.5px) saturate(.75);opacity:.6;
-    animation:drift 18s ease-in-out infinite;
-    transition:left .7s ease,top .7s ease,width .7s ease,translate .7s ease,filter .7s ease,opacity .7s ease;
-  }
-  .float.front{
-    left:50%!important;top:50%!important;translate:-50% -50%;width:clamp(260px,29vw,430px);
-    filter:none;opacity:1;
-    box-shadow:0 34px 70px -24px color-mix(in srgb,var(--ink) 50%,transparent);
-  }
-  .float img{display:block;width:100%;flex:1 1 0;min-height:0;object-fit:cover}
-  .float .when{
-    flex:0 0 auto;text-align:center;color:var(--muted);
-    font-size:8px;font-weight:600;line-height:1;letter-spacing:.16em;padding:5px 0 6px;
-    font-variant-numeric:tabular-nums;
-    transition:font-size .7s ease,letter-spacing .7s ease,padding .7s ease;
-  }
-  .float.front .when{font-size:12px;letter-spacing:.2em;padding:9px 0 11px}
-  .float:nth-child(1){left:0;top:1%;--dx:26px;--dy:18px;animation-duration:18s;animation-delay:0s}
-  .float:nth-child(2){left:65.5%;top:1%;--dx:-20px;--dy:18px;animation-duration:23s;animation-delay:-17s}
-  .float:nth-child(3){left:17%;top:0;--dx:20px;--dy:-14px;animation-duration:20s;animation-delay:-11s}
-  .float:nth-child(4){left:83%;top:4%;--dx:24px;--dy:22px;animation-duration:19s;animation-delay:-8s}
-  .float:nth-child(5){left:1%;top:33%;--dx:-22px;--dy:24px;animation-duration:22s;animation-delay:-5s}
-  .float:nth-child(6){left:66%;top:34%;--dx:-26px;--dy:-14px;animation-duration:25s;animation-delay:-20s}
-  .float:nth-child(7){left:18%;top:35%;--dx:18px;--dy:-20px;animation-duration:21s;animation-delay:-14s}
-  .float:nth-child(8){left:84%;top:36%;--dx:22px;--dy:16px;animation-duration:18s;animation-delay:-2s}
-  .float:nth-child(9){left:0;top:64%;--dx:-18px;--dy:-22px;animation-duration:24s;animation-delay:-3s}
-  .float:nth-child(10){left:67%;top:64%;--dx:-28px;--dy:-16px;animation-duration:26s;animation-delay:-9s}
-  @keyframes drift{
-    0%,100%{transform:translate(0,0)}
-    25%{transform:translate(var(--dx),calc(var(--dy) * -1))}
-    50%{transform:translate(calc(var(--dx) * .4),var(--dy))}
-    75%{transform:translate(calc(var(--dx) * -1),calc(var(--dy) * .3))}
-  }
-  @media (prefers-reduced-motion:reduce){.float{animation:none}}
-  .stage-hint{font-size:13px;color:var(--muted);margin-bottom:clamp(44px,5.5vw,72px)}
-  html:not(.js) .stage-hint{display:none}
-
-  @media (max-width:680px){
-    .work .item{flex-basis:84%}
-    .stage{height:560px}
-    .float{width:29%}
-    .float.front{width:62%}
-    .float .when{font-size:7px;letter-spacing:.14em;padding:4px 0 5px}
-    .float.front .when{font-size:11px;padding:8px 0 9px}
-    .float:nth-child(1){left:0;top:0}
-    .float:nth-child(2){left:71%;top:0}
-    .float:nth-child(3){left:35.5%;top:0}
-    .float:nth-child(4){left:0;top:26%}
-    .float:nth-child(5){left:71%;top:26%}
-    .float:nth-child(6){left:0;top:52%}
-    .float:nth-child(7){left:71%;top:52%}
-    .float:nth-child(8){left:0;top:78%}
-    .float:nth-child(9){left:35.5%;top:78%}
-    .float:nth-child(10){left:71%;top:78%}
-    .top .wrap{gap:12px}
-    .mode button{padding:4px 9px}
-  }
-
-  @media (max-width:430px){
-    .top .wrap{gap:9px}
-    .top .me{font-size:16px}
-    .mode button{padding:4px 7px;font-size:11.5px}
-    .top a.mail{font-size:12.5px}
-  }
-
-  @media (max-width:359px){
-    .top .wrap{flex-wrap:wrap;row-gap:9px}
-    .mode .spr{display:none}
-  }
-
-  html:not(.js) .tabbar{display:none}
-  html:not(.js) [role="tabpanel"][hidden]{display:block!important}
-
-  @media print{
-    :root{--paper:#fff;--ink:#000;--muted:#333;--line:#c4c4c4;--accent:#000;--gut:0}
-    .top,.tabbar,.skip,.item .go,.hero .stand,.hero-art,.lz-cap,.lz-btn,.lz-panel,.shot{display:none!important}
-    [role="tabpanel"][hidden]{display:block!important}
-    body{font-size:10pt}
-    .panel,footer.site{padding-block:14pt;border-top:1px solid #c4c4c4}
-    .hero{padding-block:0 12pt}
-    h1.tag{font-size:24pt}
-    .item,.role{break-inside:avoid}
-    .work{display:block;overflow:visible}
-    .gal-nav,.mode,#personal{display:none!important}
-    .cta{font-size:15pt}
-    a[href^="http"]::after,a[href^="mailto"]::after{content:" " attr(href);font-size:8pt;color:#555}
+  @media (max-width:760px){
+    .wrap{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:32px}
+    aside{position:static}
+    .art{width:160px;height:160px}
+    footer{grid-column:1}
+    .photos{grid-template-columns:repeat(3,minmax(0,1fr))}
   }
   html.js [data-build]{transition:opacity .44s ease,transform .44s cubic-bezier(.22,1,.36,1)}
   html.js.building [data-build]{opacity:0;transform:translateY(10px)}
@@ -500,692 +122,148 @@
 </style>
 </head>
 <body>
-
-<a class="skip" href="#panels">Skip to content</a>
-
-<div class="top">
-  <div class="wrap">
-    <span class="me" data-build>Rohan Raghu</span>
-    <div class="mode" role="group" aria-label="Site mode" data-build>
-      <button type="button" data-mode="professional" aria-pressed="true">Professional</button>
-      <button type="button" data-mode="personal" aria-pressed="false">Personal</button>
-      <svg class="spr" viewBox="-140 -52 280 104" aria-hidden="true" focusable="false"><g stroke-width="2.4" stroke-linecap="round"><line x1="117.2" y1="0.6" x2="122.6" y2="-3.8" stroke="var(--accent)"/><line x1="112.1" y1="9.8" x2="117.8" y2="11.9" stroke="#3F8F8A"/><line x1="91.4" y1="22.2" x2="95.3" y2="25.5" stroke="#D6A43A"/><line x1="45.2" y1="33.9" x2="50.1" y2="35.9" stroke="var(--accent)"/><line x1="3.6" y1="35.7" x2="0.7" y2="40.3" stroke="#3F8F8A"/><line x1="-36.4" y1="32.7" x2="-40.5" y2="39.3" stroke="#D6A43A"/><line x1="-84.1" y1="23.1" x2="-88.7" y2="29.6" stroke="var(--accent)"/><line x1="-102.3" y1="18.7" x2="-108.1" y2="17.8" stroke="#3F8F8A"/><line x1="-117.4" y1="1.2" x2="-121.7" y2="5.3" stroke="#D6A43A"/><line x1="-103.7" y1="-17.5" x2="-110.4" y2="-16.8" stroke="var(--accent)"/><line x1="-79.2" y1="-25.9" x2="-84.7" y2="-29.6" stroke="#3F8F8A"/><line x1="-54.6" y1="-32.6" x2="-60.0" y2="-34.2" stroke="#D6A43A"/><line x1="5.5" y1="-35.0" x2="4.9" y2="-40.9" stroke="var(--accent)"/><line x1="47.2" y1="-32.0" x2="49.1" y2="-37.6" stroke="#3F8F8A"/><line x1="87.9" y1="-23.9" x2="93.3" y2="-25.9" stroke="#D6A43A"/><line x1="108.1" y1="-12.7" x2="115.3" y2="-15.1" stroke="var(--accent)"/></g></svg>
-    </div>
-    <a class="mail" href="#contact" data-build>Contact</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<aside>
+  <div class="art" data-build><canvas id="lorenz" aria-hidden="true"></canvas></div>
+  <h1 data-build>Rohan Raghu</h1>
+  <div class="g" data-build>Founder at Numeraldo.<br>MIT, Class of 2030.</div>
+  <ul class="links">
+    <li data-build><a href="mailto:rohansky@mit.edu">Email</a></li>
+    <li data-build><a href="https://www.linkedin.com/in/rohan-raghu/" rel="noopener">LinkedIn</a></li>
+    <li data-build><a href="https://github.com/rohanKraghu" target="_blank" rel="noopener">GitHub</a></li>
+    <li data-build><a href="https://drive.google.com/file/d/1UW79_YkT75EXo4CSBRI5zAsjaoH72mxc/view" target="_blank" rel="noopener">Resume</a></li>
+    <li data-build><a href="https://drive.google.com/file/d/1a4m2MELCSOLzXVYQ5rJhc83yZAnm_Ekg/view" target="_blank" rel="noopener">CV</a></li>
+  </ul>
+  <button class="lz-btn" id="lz-toggle" data-build aria-expanded="false" aria-controls="lz-panel">Adjust the attractor</button>
+  <div class="lz-panel" id="lz-panel" hidden>
+    <p class="lz-eq"><span>dx/dt = σ(y − x)</span><span>dy/dt = x(ρ − z) − y</span><span>dz/dt = xy − βz</span></p>
+    <div class="lz-ctl"><span class="k"><label for="lz-sigma">sigma σ</label><output for="lz-sigma" id="lz-sigma-v">10.0</output></span>
+      <input id="lz-sigma" type="range" min="2" max="20" step="0.5" value="10"></div>
+    <div class="lz-ctl"><span class="k"><label for="lz-rho">rho ρ</label><output for="lz-rho" id="lz-rho-v">28.0</output></span>
+      <input id="lz-rho" type="range" min="2" max="50" step="0.5" value="28"></div>
+    <div class="lz-ctl"><span class="k"><label for="lz-beta">beta β</label><output for="lz-beta" id="lz-beta-v">2.67</output></span>
+      <input id="lz-beta" type="range" min="0.3333" max="5" step="0.1667" value="2.6667"></div>
+    <div class="lz-ctl"><span class="k"><label for="lz-speed">speed</label><output for="lz-speed" id="lz-speed-v">5</output></span>
+      <input id="lz-speed" type="range" min="1" max="10" step="1" value="5"></div>
+    <p class="lz-note" id="lz-motion" hidden>Your system is set to reduce motion, so the attractor is drawn once and left still.</p>
+    <button class="lz-btn" id="lz-reset">Reset</button>
   </div>
-</div>
+</aside>
 
-<div class="hero">
-  <div class="wrap hero-grid">
-    <div class="lede">
-      <span class="lbl" data-build>Mathematics &amp; artificial intelligence</span>
-      <h1 class="tag" data-build>Making numbers mean something</h1>
-      <p class="stand" data-build>I'm interested in the moment a number stops being noise and becomes a
-        decision.
-        Most of what I build is about getting from one to the other, whether it is a catalyst model,
-        a market forecast, or somebody's first bank account.</p>
-      <p class="lz-cap" data-build><b>Lorenz Attractor</b>, 1963: three simple equations with no randomness in them, and
-        forecasting still fails. A backtest that fakes an edge falls into the same trap: a precise
-        number that has stopped meaning anything. Drag ρ below 24.74 and the wandering stops.</p>
-    </div>
+<main id="main">
+  <h2 data-build id="about">about</h2>
+  <p data-build>I'm interested in the moment a number stops being noise and becomes a decision. Most of what I build is about getting from one to the other, whether it is a catalyst model, a market forecast, or somebody's first bank account.</p>
+  <p data-build>Outside work it is mostly cards and dark skies. I practice card magic (I play poker too, and never mix the two), photograph the night sky, and once logged 40 Messier objects from a park path. I've skied and practiced karate since I was 5, and lately I've been hiking before sunrise and cubing: sub-30 on the 3x3, sub-10 on the Pyraminx.</p>
+  <h2 data-build id="work">projects</h2>
+  <div class="item" data-build><span class="t">Countersign</span>. A security layer for AI agents that handle money. It scans what an agent reads for hidden instructions, then checks what the agent does next, so a doctored invoice cannot quietly redirect a payment. <a href="countersign/">project and progress</a>
+    <div class="meta">[in development, since 2026] Python, PyTorch, ONNX, FastAPI</div></div>
+  <div class="item" data-build><span class="t">Numeraldo</span>. The numeracy and financial literacy nonprofit I founded and still run. I incorporated the 501(c)(3), wrote the curriculum, built the partnerships, and teach the weekly session myself. <a href="https://numeraldo.org">numeraldo.org</a>
+    <div class="meta">[running, since 2024] 1,000+ people taught, 20 volunteers, Casio partnership</div>
+    <ul class="subs">
+      <li><a href="https://numeraldo.org/crash-course/">Financial Literacy Crash Course</a>, 16 free modules for teenagers and seniors</li>
+      <li><a href="https://github.com/rohanKraghu/retirement-tool" target="_blank" rel="noopener">Retirement projection calculator</a>, built for workshop attendees, 77 tests</li>
+    </ul></div>
+  <div class="item" data-build><span class="t">Honest backtester</span>. A trading-strategy simulator built to catch its own false positives. It starts from the comfortable version of a strategy (Sharpe 6.94) and removes five flattering assumptions one at a time. Letting the model see tomorrow's prices accounted for 94% of the edge by itself; tested honestly across 200 paths, the same strategy earns about 0.22. <a href="honest-backtest/">write-up</a>
+    <div class="meta">[open source, 350 tests] Python, NumPy, event-driven, point-in-time data</div></div>
+  <div class="item" data-build><span class="t">Finding planets in starlight</span>. A planet crossing in front of its star dims the light by a fraction of a percent, on a schedule. This pipeline flattens each light curve, searches it for that repeating dip, then scores 23 measurements of every candidate with a gradient-boosted classifier. On real TESS candidates that follow-up has since resolved, it ranks the confirmed planets above the false positives with an average precision of 0.84, against 0.49 for guessing. <a href="transit-detection/">write-up</a>
+    <div class="meta">[open source, 574 tests] Python, scikit-learn, NumPy, SciPy</div></div>
+  <div class="item" data-build><span class="t">Lunar Landing Site Navigator</span>. My NASA Space Apps 2026 project. Pick up to three places to land on the Moon and a date, and it shows the Sun and Earth against each site's real terrain horizon, counts down to the next sunset and Earthset, and scores the stay for power and contact with Earth. Near the south pole two sites 20 km apart can get 100% and 0% sunlight. Positions agree with JPL Horizons to within 0.001°. <a href="lunar-landing-site-navigator/">app</a>
+    <div class="meta">[live, NASA Space Apps 2026] Python, JavaScript, JPL DE440, LRO LOLA</div></div>
+  <div class="item" data-build><span class="t">Slopify</span>. A parody store builder. Type any vague idea and it invents a brand, six products, a markup of a few hundred percent and a countdown timer that never ends. Every store is rebuilt from its link, so anyone you send it to sees the same one. <a href="slopify/">open a store</a>
+    <div class="meta">[live, for fun] HTML, CSS, JavaScript, Canvas</div></div>
 
-    <div class="hero-art" data-build><canvas id="lorenz" aria-hidden="true"></canvas></div>
+  <h2 data-build id="experience">experience</h2>
+  <div class="role" data-build><b>Incoming Intern</b>, Rox <span class="g">(4 weeks), starting Jan 2027</span>
+    <ul>
+      <li><b>Agent orchestration and modularization:</b> transitioning task execution from rigid, hand-coded subagents to a unified architecture where a primary agent delegates complex workflows to general-purpose subagents equipped with modular skills.</li>
+      <li><b>Long-horizon agent evaluation and simulation:</b> leveraging time-compressed mock environments to convert historical interaction traces into full simulated rollouts, enabling rapid diagnosis of failure modes and iterative improvements to autonomous agent behavior.</li>
+    </ul></div>
+  <div class="role" data-build><b>Founder</b>, <a href="https://numeraldo.org" rel="noopener">Numeraldo</a> <span class="g">(501(c)(3) nonprofit), Sep 2024 to present</span>
+    <ul>
+      <li>Founded and grew a 501(c)(3) that teaches numeracy and financial literacy to underserved youth, seniors, and people opening their first bank account.</li>
+      <li>Designed and led quantitative-reasoning and financial literacy workshops for 1,000+ attendees; guided 120+ through bank account setup and 70+ through Roth IRA retirement planning.</li>
+      <li>Secured a Casio calculator sponsorship, and built a weekly math mentorship partnership with the local Boys &amp; Girls Club serving 40+ students.</li>
+      <li>Recruited and managed 20 volunteers and raised $1,000+ in grants across two partner organizations.</li>
+    </ul></div>
+  <div class="role" data-build><b>Research Astronomer</b>, Exoplanet Watch <span class="g">(NASA Jet Propulsion Laboratory), Dec 2024 to present</span>
+    <ul>
+      <li>Observed and reduced hundreds of exoplanet transit light curves with EXOTIC, refining mid-transit times so the ephemerides stay current for JWST and Ariel follow-up.</li>
+      <li>Published validated datasets to the public Exoplanet Watch archive and mentored new observers on calibration and photometry.</li>
+    </ul></div>
+  <div class="role" data-build><b>Virtual Metrology Researcher</b>, MIT Center for Transportation and Logistics <span class="g">(Deep Knowledge Lab for Supply Chain and Logistics, Cambridge, MA), Oct 2026 to present</span>
+    <ul>
+      <li>Prototyping a decision-oriented virtual metrology framework, augmented with generative AI, for yield-risk control at the unit-process level in high-mix semiconductor manufacturing.</li>
+      <li>Supervised by Dr. Elenna Dugundji and Dr. Ziyan Li.</li>
+    </ul></div>
+  <div class="role" data-build><b>Hedge Fund Analyst</b>, TruSuccess Investments <span class="g">(Rockaway, NJ), Jun to Aug 2025</span>
+    <ul>
+      <li>Raised annual returns by 5% with quantitative models of proprietary equity and macroeconomic data, built on statistical inference and time-series analysis.</li>
+      <li>Built a Python forecasting and back-testing framework from scratch: regression models, volatility and moving-average indicators, sentiment signals, and reusable data-ingestion modules.</li>
+      <li>Used machine learning to find trading patterns and measure risk exposure. The probability models and performance attribution informed $100K+ in investment decisions.</li>
+    </ul></div>
+  <div class="role" data-build><b>Astronomy and Astrophotography Instructor</b>, Astroverse <span class="g">(contracted event sites, New Jersey), Feb 2024 to Oct 2025</span>
+    <ul>
+      <li>Taught astrophotography and observation on telescope and computer-imaging systems, and led weekly observing sessions with the Morris Museum Astronomical Society.</li>
+      <li>Ran statewide public viewing events drawing 200+ attendees.</li>
+    </ul></div>
+  <div class="role" data-build><b>Research Intern</b>, MIT Chemical Engineering <span class="g">(HIP-SAT Program, Michael Strano Lab, Cambridge, MA), Jun to Aug 2024</span>
+    <ul>
+      <li>Did experimental and computational research on a dual-catalyst methane and CO₂ fixation system for sustainable polymer synthesis and carbon sequestration, as 1 of 7 interns selected nationwide.</li>
+      <li>Built Python data-processing and firmware pipelines to model catalyst efficiency; parameter tuning and numerical optimization raised production efficiency 25%, and the work fed into a paper.</li>
+      <li>Stayed on past the summer to finish publication-level validation, and presented the results at an MIT Chemical Engineering symposium.</li>
+    </ul></div>
 
-    <div class="meta">
-      <span class="where" data-build>Founder at Numeraldo.<br>MIT, Class of 2030.</span>
-      <a href="https://www.linkedin.com/in/rohan-raghu/" rel="noopener" data-build>LinkedIn</a>
-      <a href="https://drive.google.com/file/d/1UW79_YkT75EXo4CSBRI5zAsjaoH72mxc/view" target="_blank" rel="noopener" data-build>Resume</a>
-      <a href="https://drive.google.com/file/d/1a4m2MELCSOLzXVYQ5rJhc83yZAnm_Ekg/view" target="_blank" rel="noopener" data-build>CV</a>
-      <button class="lz-btn" id="lz-toggle" aria-expanded="false" aria-controls="lz-panel">Adjust</button>
-      <div class="lz-panel" id="lz-panel" hidden>
-        <p class="lz-eq">
-          <span>dx/dt = σ(y − x)</span>
-          <span>dy/dt = x(ρ − z) − y</span>
-          <span>dz/dt = xy − βz</span>
-        </p>
-        <div class="lz-grid">
-          <div class="lz-ctl">
-            <span class="k"><label for="lz-sigma">Sigma <i>σ</i></label><output for="lz-sigma" id="lz-sigma-v">10.0</output></span>
-            <input id="lz-sigma" type="range" min="2" max="20" step="0.5" value="10">
-          </div>
-          <div class="lz-ctl">
-            <span class="k"><label for="lz-rho">Rho <i>ρ</i></label><output for="lz-rho" id="lz-rho-v">28.0</output></span>
-            <input id="lz-rho" type="range" min="2" max="50" step="0.5" value="28">
-          </div>
-          <div class="lz-ctl">
-            <span class="k"><label for="lz-beta">Beta <i>β</i></label><output for="lz-beta" id="lz-beta-v">2.67</output></span>
-            <input id="lz-beta" type="range" min="0.3333" max="5" step="0.1667" value="2.6667">
-          </div>
-          <div class="lz-ctl">
-            <span class="k"><label for="lz-speed">Speed</label><output for="lz-speed" id="lz-speed-v">5</output></span>
-            <input id="lz-speed" type="range" min="1" max="10" step="1" value="5">
-          </div>
-        </div>
-        <p class="lz-note" id="lz-motion" hidden>Your system is set to reduce motion, so the
-          attractor is drawn once and left still.</p>
-        <button class="lz-btn" id="lz-reset">Reset</button>
-      </div>
-    </div>
-  </div>
-</div>
+  <h2 data-build>at MIT</h2>
+  <div class="role" data-build><b>AI Safety Fundamentals Fellow</b>, MIT AI Alignment (MAIA) <span class="g">(Cambridge, MA), Sep 2026 to present</span>
+    <ul>
+      <li>Selected for MAIA's AI Safety Fundamentals program, a structured course on alignment, interpretability and AI risk.</li>
+      <li>Take part in a reading group on AI timelines and capabilities forecasting.</li>
+    </ul></div>
+  <div class="role" data-build><b>Organizer</b>, iQuHACK, MIT's Interdisciplinary Quantum Hackathon <span class="g">(Cambridge, MA), Sep 2026 to present</span>
+    <ul><li>Help organize MIT's annual quantum computing hackathon, which brings students from across the country together to build projects with industry and academic partners.</li></ul></div>
+  <div class="role" data-build><b>Career Fair Sponsor Organizer</b>, MIT Energy and Climate Club <span class="g">(Cambridge, MA), Sep 2026 to present</span>
+    <ul><li>Recruit and coordinate corporate sponsors for the club's career fair, acting as the point of contact between companies and the organizing team.</li></ul></div>
 
-<div class="tabbar">
-  <div class="wrap">
-    <div class="tabs" role="tablist" aria-label="Sections" data-build>
-      <button role="tab" id="t-work" aria-controls="p-work" data-hash="work" aria-selected="true" tabindex="0">Work</button>
-      <button role="tab" id="t-exp" aria-controls="p-exp" data-hash="experience" aria-selected="false" tabindex="-1">Experience</button>
-      <button role="tab" id="t-about" aria-controls="p-about" data-hash="about" aria-selected="false" tabindex="-1">About</button>
-    </div>
-  </div>
-</div>
+  <h2 data-build>why</h2>
+  <p data-build>I started Numeraldo because the people who struggle most with numbers are rarely the people offered help with them.</p>
+  <p data-build>The same instinct shows up in the rest of my work. In the Strano Lab I wrote the pipelines that made the catalyst data readable instead of waiting for someone else to. At a hedge fund I built the back-testing framework from scratch and learned quickly to ask how a backtest is lying before asking what it claims. At Numeraldo I still teach the weekly session myself. I study mathematics and artificial intelligence at MIT, and I'm looking for work where shipping the thing is part of the job.</p>
 
-<main id="panels">
+  <h2 data-build>education</h2>
+  <p data-build><b>Massachusetts Institute of Technology</b> <span class="g">[2030]</span><br>B.S. candidate, Mathematics and Artificial Intelligence (Course 18 and Course 6-4). Cambridge, MA.</p>
+  <p data-build><b>Stanford University Online High School</b> <span class="g">[2026]</span><br>3.97 GPA, 1580 SAT (800 M, 780 V), 36 ACT, 10 perfect AP scores. Redwood City, CA.</p>
+  <p data-build><b>Y Combinator Startup School</b> <span class="g">[2026]</span><br>YC's program for early-stage founders.</p>
 
-  <section class="panel" role="tabpanel" id="p-work" aria-labelledby="t-work" tabindex="-1">
-    <div class="wrap">
+  <h2 data-build>honors</h2>
+  <p data-build><b>Gold Medal, USA Astronomy/Astrophysics Olympiad</b> <span class="g">[2025]</span><br>Top 5 nationally; Team USA at the International Olympiad on Astronomy and Astrophysics.</p>
+  <p data-build><b>Gold Medal, US Congressional Award</b> <span class="g">[2026]</span><br>Congress's highest civilian honor for youth.</p>
+  <p data-build><b>First Place, Traders@MIT Estimathon</b> <span class="g">[2026]</span><br>Estimation contest at MIT's annual trading conference.</p>
+  <p data-build><b>First Place, Stanford OHS Science Bowl</b> <span class="g">[2024, 2025]</span><br>First in consecutive years; the 2024 field was approximately 390 students.</p>
+  <p data-build><b>First Place, Messier Object Observation Challenge</b> <span class="g">[2025]</span><br>Observed 40 deep-sky objects from the Messier catalogue.</p>
 
-      <div class="gal-nav">
-        <span class="hint">Swipe to see each project.</span>
-        <button type="button" id="gal-prev" aria-label="Previous project" aria-controls="work-gallery">&larr;</button>
-        <button type="button" id="gal-next" aria-label="Next project" aria-controls="work-gallery">&rarr;</button>
-      </div>
-      <div class="work" id="work-gallery" tabindex="0" aria-label="Projects">
-        <a class="item" href="countersign/">
-          <div class="rail">
-            <span class="num idx">01</span>
-            <div class="shot"><img class="lt" src="assets/proto-countersign-light.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""><img class="dk" src="assets/proto-countersign.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""></div>
-          </div>
-          <div class="main">
-            <h3>Countersign</h3>
-            <p class="desc">A security layer for AI agents that handle
-              money. It scans what an agent reads for hidden instructions, then checks what the
-              agent does next, so a doctored invoice cannot quietly redirect a payment.</p>
-            <span class="go">See the project and progress →</span>
-          </div>
-          <div class="aside">
-            <span class="status"><span class="dot"></span><span class="lbl">In development · since 2026</span></span>
-            <span class="stack">Python · PyTorch · ONNX · FastAPI</span>
-          </div>
-        </a>
+  <h2 data-build>skills</h2>
+  <dl class="dl">
+    <dt>languages</dt><dd>Python, Java, C/C++, JavaScript, MATLAB, R</dd>
+    <dt>ml, data</dt><dd>NumPy, pandas, scikit-learn, PyTorch, TensorFlow; regression, forecasting, back-testing</dd>
+    <dt>tools</dt><dd>Git/GitHub, Jupyter, SQL, Linux/CLI, LaTeX</dd>
+  </dl>
 
-        <div class="item">
-          <a class="item-link" href="https://numeraldo.org">
-          <div class="rail">
-            <span class="num idx">02</span>
-            <div class="shot"><img src="assets/proto-numeraldo.webp" width="1050" height="705" loading="lazy" decoding="async" alt="A cartoon of a Numeraldo session at the Boys &amp; Girls Club: students at tables, a whiteboard behind reading Earn, Save, Share, Spend."></div>
-          </div>
-          <div class="main">
-            <h3>Numeraldo</h3>
-            <p class="desc">The numeracy and financial literacy nonprofit I founded and still run.
-              I incorporated the 501(c)(3), wrote the curriculum, built the partnerships, and teach
-              the weekly session myself.</p>
-            <span class="go">Visit the site →</span>
-          </div>
-          </a>
-          <div class="subs">
-            <span class="lbl">Subprojects</span>
-            <a class="sub" href="https://numeraldo.org/crash-course/">
-              <img src="assets/proto-crash-course.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
-              <span><b>Financial Literacy Crash Course</b><span>16 free modules for teenagers and seniors</span></span>
-            </a>
-            <a class="sub" href="https://github.com/rohanKraghu/retirement-tool" target="_blank" rel="noopener">
-              <img src="assets/proto-retirement.webp" width="1200" height="800" loading="lazy" decoding="async" alt="">
-              <span><b>Retirement projection calculator</b><span>Built for workshop attendees · 77 tests</span></span>
-            </a>
-          </div>
-          <div class="aside">
-            <span class="status"><span class="dot"></span><span class="lbl">Running · since 2024</span></span>
-            <span class="stack">1,000+ people taught · 20 volunteers · Casio partnership</span>
-          </div>
-        </div>
+  <h2 data-build>coursework</h2>
+  <dl class="dl">
+    <dt>MIT</dt><dd>18.701 Abstract Algebra I; 18.C20 Computational Problem Solving &amp; Software Construction; 6.1010 Advanced Python Programming &amp; Algorithmic Techniques</dd>
+    <dt>university</dt><dd>Linear Algebra; Differential Equations; Multivariable Calculus; Number Theory (TA); Logic (TA)</dd>
+    <dt>electives</dt><dd>Astrophysics (TA); Astronomy Research Seminar; Advanced Topics in Microeconomics (<a href="assets/microeconomics-of-the-space-market.pdf" target="_blank" rel="noopener">The Microeconomics of the Space Market</a>)</dd>
+    <dt>AP</dt><dd>Calculus BC (TA); Statistics (TA); Physics C: Mechanics; Physics C: Electricity &amp; Magnetism; Chemistry (TA); Microeconomics (TA)</dd>
+  </dl>
+  <p class="g">University-level, electives and AP courses taken at Stanford OHS.</p>
 
-        <a class="item" href="honest-backtest/">
-          <div class="rail">
-            <span class="num idx">03</span>
-            <div class="shot"><img class="lt" src="assets/proto-honest-backtest-light.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""><img class="dk" src="assets/proto-honest-backtest.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""></div>
-          </div>
-          <div class="main">
-            <h3>Honest backtester</h3>
-            <p class="desc">A trading-strategy simulator built to catch its own false positives. It
-              starts from the comfortable version of a strategy (Sharpe 6.94) and removes five
-              flattering assumptions one at a time. Letting the model see tomorrow's prices
-              accounted for 94% of the edge by itself; tested honestly across 200 paths, the
-              same strategy earns about 0.22.</p>
-            <span class="go">Read the write-up →</span>
-          </div>
-          <div class="aside">
-            <span class="status"><span class="dot"></span><span class="lbl">Open source · 350 tests</span></span>
-            <span class="stack">Python · NumPy · event-driven, point-in-time data</span>
-          </div>
-        </a>
-
-        <a class="item" href="transit-detection/">
-          <div class="rail">
-            <span class="num idx">04</span>
-            <div class="shot"><img src="assets/proto-transit.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""></div>
-          </div>
-          <div class="main">
-            <h3>Finding planets in starlight</h3>
-            <p class="desc">A planet crossing in front of its star dims the light by a fraction of a
-              percent, on a schedule. This pipeline flattens each light curve, searches it for that
-              repeating dip, then scores 23 measurements of every candidate with a gradient-boosted
-              classifier. It is judged on real TESS candidates that follow-up has since resolved: it
-              ranks the confirmed planets above the false positives with an average precision
-              of 0.84, against 0.49 for guessing.</p>
-            <span class="go">Read the write-up →</span>
-          </div>
-          <div class="aside">
-            <span class="status"><span class="dot"></span><span class="lbl">Open source · 574 tests</span></span>
-            <span class="stack">Python · scikit-learn · NumPy · SciPy</span>
-          </div>
-        </a>
-
-        <a class="item" href="slopify/">
-          <div class="rail">
-            <span class="num idx">05</span>
-            <div class="shot"><img src="assets/proto-slopify.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""></div>
-          </div>
-          <div class="main">
-            <h3>Slopify</h3>
-            <p class="desc">A parody store builder. Type any vague idea and it invents a brand,
-              six products, a markup of a few hundred percent and a countdown timer that never ends. Every store
-              is rebuilt from its link, so anyone you send it to sees the same one.</p>
-            <span class="go">Open a store →</span>
-          </div>
-          <div class="aside">
-            <span class="status"><span class="dot"></span><span class="lbl">Live · for fun</span></span>
-            <span class="stack">HTML · CSS · JavaScript · Canvas</span>
-          </div>
-        </a>
-
-        <a class="item" href="lunar-landing-site-navigator/">
-          <div class="rail">
-            <span class="num idx">06</span>
-            <div class="shot"><img src="assets/proto-lunar.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""></div>
-          </div>
-          <div class="main">
-            <h3>Lunar Landing Site Navigator</h3>
-            <p class="desc">My NASA Space Apps 2026 project. Pick up to three places to land on the Moon
-              and a date, and it shows the Sun and Earth against each site's real terrain horizon,
-              counts down to the next sunset and Earthset, and scores the stay for power and contact
-              with Earth. Near the south pole two sites 20 km apart can get 100% and 0% sunlight.
-              Positions agree with JPL Horizons to within 0.001°.</p>
-            <span class="go">Open the app →</span>
-          </div>
-          <div class="aside">
-            <span class="status"><span class="dot"></span><span class="lbl">Live · NASA Space Apps 2026</span></span>
-            <span class="stack">Python · JavaScript · JPL DE440 · LRO LOLA</span>
-          </div>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="panel" role="tabpanel" id="p-exp" aria-labelledby="t-exp" tabindex="-1" hidden>
-    <div class="wrap">
-      <div class="intro bare">
-        <span class="lbl">Experience</span>
-      </div>
-
-      <article class="role">
-        <span class="when">Sep 2024 – Present</span>
-        <div class="body">
-          <h3>Founder</h3>
-          <p class="org"><a href="https://numeraldo.org" rel="noopener">Numeraldo</a> · 501(c)(3) nonprofit</p>
-          <ul>
-            <li>Founded and grew a 501(c)(3) that teaches numeracy and financial literacy to
-              underserved youth, seniors, and people opening their first bank account.</li>
-            <li>Designed and led quantitative-reasoning and financial literacy workshops for
-              <b>1,000+ attendees</b>; guided <b>120+</b> through bank account setup and <b>70+</b>
-              through Roth IRA retirement planning.</li>
-            <li>Secured a Casio calculator sponsorship, and built a weekly math mentorship
-              partnership with the local Boys &amp; Girls Club serving <b>40+ students</b>.</li>
-            <li>Recruited and managed <b>20 volunteers</b> and raised <b>$1,000+</b> in grants across
-              two partner organizations.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Dec 2024 – Present</span>
-        <div class="body">
-          <h3>Research Astronomer</h3>
-          <p class="org">Exoplanet Watch · NASA Jet Propulsion Laboratory</p>
-          <ul>
-            <li>Observed and reduced <b>hundreds</b> of exoplanet transit light curves with EXOTIC,
-              refining mid-transit times so the ephemerides stay current for JWST and Ariel
-              follow-up.</li>
-            <li>Published validated datasets to the public Exoplanet Watch archive and mentored new
-              observers on calibration and photometry.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Oct 2026 – Present</span>
-        <div class="body">
-          <h3>Virtual Metrology Researcher</h3>
-          <p class="org">MIT Center for Transportation and Logistics · Deep Knowledge Lab for Supply
-            Chain and Logistics · Cambridge, MA</p>
-          <ul>
-            <li>Prototyping a decision-oriented virtual metrology framework, augmented with
-              generative AI, for yield-risk control at the unit-process level in high-mix
-              semiconductor manufacturing.</li>
-            <li>Supervised by Dr. Elenna Dugundji and Dr. Ziyan Li.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Jun – Aug 2025</span>
-        <div class="body">
-          <h3>Hedge Fund Analyst</h3>
-          <p class="org">TruSuccess Investments · Rockaway, NJ</p>
-          <ul>
-            <li>Raised annual returns by <b>5%</b> with quantitative models of proprietary equity
-              and macroeconomic data, built on statistical inference and time-series analysis.</li>
-            <li>Built a Python forecasting and back-testing framework from scratch: regression
-              models, volatility and moving-average indicators, sentiment signals, and reusable
-              data-ingestion modules.</li>
-            <li>Used machine learning to find trading patterns and measure risk exposure. The
-              probability models and performance attribution informed <b>$100K+</b> in investment
-              decisions.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Feb 2024 – Oct 2025</span>
-        <div class="body">
-          <h3>Astronomy and Astrophotography Instructor</h3>
-          <p class="org">Astroverse · Contracted event sites, New Jersey</p>
-          <ul>
-            <li>Taught astrophotography and observation on telescope and computer-imaging systems,
-              and led weekly observing sessions with the Morris Museum Astronomical Society.</li>
-            <li>Ran statewide public viewing events drawing <b>200+ attendees</b>.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Jun – Aug 2024</span>
-        <div class="body">
-          <h3>Research Intern</h3>
-          <p class="org">MIT Chemical Engineering · HIP-SAT Program, Michael Strano Lab · Cambridge, MA</p>
-          <ul>
-            <li>Did experimental and computational research on a dual-catalyst methane and
-              CO₂ fixation system for sustainable polymer synthesis and carbon sequestration, as
-              <b>1 of 7</b> interns selected nationwide.</li>
-            <li>Built Python data-processing and firmware pipelines to model catalyst efficiency;
-              parameter tuning and numerical optimization raised production efficiency <b>25%</b>, and the work fed into a paper.</li>
-            <li>Stayed on past the summer to finish publication-level validation, and presented
-              the results at an MIT Chemical Engineering symposium.</li>
-          </ul>
-        </div>
-      </article>
-
-      <div class="intro bare later">
-        <span class="lbl">At MIT</span>
-      </div>
-
-      <article class="role">
-        <span class="when">Sep 2026 – Present</span>
-        <div class="body">
-          <h3>AI Safety Fundamentals Fellow</h3>
-          <p class="org">MIT AI Alignment (MAIA) · Cambridge, MA</p>
-          <ul>
-            <li>Selected for MAIA's AI Safety Fundamentals program, a structured course on
-              alignment, interpretability and AI risk.</li>
-            <li>Take part in a reading group on AI timelines and capabilities forecasting.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Sep 2026 – Present</span>
-        <div class="body">
-          <h3>Organizer</h3>
-          <p class="org">iQuHACK, MIT's Interdisciplinary Quantum Hackathon · Cambridge, MA</p>
-          <ul>
-            <li>Help organize MIT's annual quantum computing hackathon, which brings students from
-              across the country together to build projects with industry and academic partners.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="role">
-        <span class="when">Sep 2026 – Present</span>
-        <div class="body">
-          <h3>Career Fair Sponsor Organizer</h3>
-          <p class="org">MIT Energy and Climate Club · Cambridge, MA</p>
-          <ul>
-            <li>Recruit and coordinate corporate sponsors for the club's career fair, acting as the
-              point of contact between companies and the organizing team.</li>
-          </ul>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="panel" role="tabpanel" id="p-about" aria-labelledby="t-about" tabindex="-1" hidden>
-    <div class="wrap">
-      <div class="bio">
-        <span class="lbl">About</span>
-        <div class="text">
-          <p class="big">I started Numeraldo because the people who struggle most with numbers are
-            rarely the people offered help with them.</p>
-          <p class="body-copy">The same instinct shows up in the rest of my work. In the Strano Lab I wrote the pipelines
-            that made the catalyst data readable instead of waiting for someone else to. At a hedge
-            fund I built the back-testing framework from scratch and learned quickly to ask how a
-            backtest is lying before asking what it claims. At Numeraldo I still teach the weekly
-            session myself. I study mathematics and artificial
-            intelligence at MIT, and I'm looking for work where shipping the
-            thing is part of the job.</p>
-        </div>
-      </div>
-
-      <div class="details">
-        <div class="col-a">
-          <span class="lbl">Education</span>
-          <dl>
-            <div class="d">
-              <dt>Massachusetts Institute of Technology<span class="yr">2030</span></dt>
-              <dd>B.S. candidate, Mathematics and Artificial Intelligence · Course 18 and Course 6-4.
-                Cambridge, MA.</dd>
-            </div>
-            <div class="d">
-              <dt>Stanford University Online High School<span class="yr">2026</span></dt>
-              <dd>3.97 GPA · 1580 SAT (800 M, 780 V) · 36 ACT · 10 perfect AP scores.
-                Redwood City, CA.</dd>
-            </div>
-            <div class="d">
-              <dt>Y Combinator Startup School<span class="yr">2026</span></dt>
-              <dd>YC's program for early-stage founders.</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="col-b">
-          <span class="lbl">Honors</span>
-          <dl>
-            <div class="d">
-              <dt>Gold Medal, USA Astronomy/Astrophysics Olympiad<span class="yr">2025</span></dt>
-              <dd>Top 5 nationally; Team USA at the International Olympiad on Astronomy and
-                Astrophysics.</dd>
-            </div>
-            <div class="d">
-              <dt>Gold Medal, US Congressional Award<span class="yr">2026</span></dt>
-              <dd>Congress's highest civilian honor for youth.</dd>
-            </div>
-            <div class="d">
-              <dt>First Place, Traders@MIT Estimathon<span class="yr">2026</span></dt>
-              <dd>Estimation contest at MIT's annual trading conference.</dd>
-            </div>
-            <div class="d">
-              <dt>First Place, Stanford OHS Science Bowl<span class="yr">2024, 2025</span></dt>
-              <dd>First in consecutive years; the 2024 field was approximately 390 students.</dd>
-            </div>
-            <div class="d">
-              <dt>First Place, Messier Object Observation Challenge<span class="yr">2025</span></dt>
-              <dd>Observed 40 deep-sky objects from the Messier catalogue.</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="col-c">
-          <span class="lbl">Skills</span>
-          <dl>
-            <div class="d"><dt>Languages</dt>
-              <dd>Python, Java, C/C++, JavaScript, MATLAB, R</dd></div>
-            <div class="d"><dt>ML &amp; data</dt>
-              <dd>NumPy, pandas, scikit-learn, PyTorch, TensorFlow; regression, forecasting,
-                back-testing</dd></div>
-            <div class="d"><dt>Tools</dt>
-              <dd>Git/GitHub, Jupyter, SQL, Linux/CLI, LaTeX</dd></div>
-          </dl>
-        </div>
-      </div>
-
-      <div class="details courses">
-        <div class="col-a">
-          <span class="lbl">Coursework · MIT</span>
-          <ul class="courselist">
-            <li><span class="cn">18.701</span><span>Abstract Algebra I</span></li>
-            <li><span class="cn">18.C20</span><span>Computational Problem Solving &amp; Software Construction</span></li>
-            <li><span class="cn">6.1010</span><span>Advanced Python Programming &amp; Algorithmic Techniques</span></li>
-          </ul>
-        </div>
-
-        <div class="col-b">
-          <span class="lbl">University-level · Stanford OHS</span>
-          <ul class="courselist plain">
-            <li>Linear Algebra</li>
-            <li>Differential Equations</li>
-            <li>Multivariable Calculus</li>
-            <li>Number Theory<span class="ta">(TA)</span></li>
-            <li>Logic<span class="ta">(TA)</span></li>
-          </ul>
-          <span class="lbl sub">Advanced electives</span>
-          <ul class="courselist plain">
-            <li>Astrophysics<span class="ta">(TA)</span></li>
-            <li>Astronomy Research Seminar</li>
-            <li>Advanced Topics in Microeconomics
-              <a class="paper" href="assets/microeconomics-of-the-space-market.pdf" target="_blank" rel="noopener">The Microeconomics of the Space Market &rarr;</a>
-            </li>
-          </ul>
-        </div>
-
-        <div class="col-c">
-          <span class="lbl">Advanced Placement · Stanford OHS</span>
-          <ul class="courselist plain">
-            <li>Calculus BC<span class="ta">(TA)</span></li>
-            <li>Statistics<span class="ta">(TA)</span></li>
-            <li>Physics C: Mechanics</li>
-            <li>Physics C: Electricity &amp; Magnetism</li>
-            <li>Chemistry<span class="ta">(TA)</span></li>
-            <li>Microeconomics<span class="ta">(TA)</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <h2 data-build id="contact">contact</h2>
+  <p data-build>Looking for work in quantitative research, ML, and software. Say hello at <a href="mailto:rohansky@mit.edu">rohansky@mit.edu</a>.</p>
 </main>
-
-<section id="personal" class="panel" aria-label="Personal">
-  <div class="wrap">
-    <div class="stage" id="stage" role="button" tabindex="0" aria-label="Bring the next photo to the front">
-      <div class="float front"><img src="assets/me-hike.webp" width="800" height="1000" alt="Me in a hood and headlamp on a foggy granite summit."><span class="when">2026</span></div>
-      <div class="float"><img src="assets/me-cards.webp" width="800" height="1000" loading="lazy" alt="Me doing a card trick at a table covered in decks."><span class="when">2025</span></div>
-      <div class="float"><img src="assets/me-car.webp" width="800" height="1000" loading="lazy" alt="Me in a suit and lanyard beside a red Mercedes-AMG on display under an AMG sign."><span class="when">2025</span></div>
-      <div class="float"><img src="assets/me-river.webp" width="800" height="1000" loading="lazy" alt="Me waving from a rock in the middle of a rushing river, framed by bare branches."><span class="when">2025</span></div>
-      <div class="float"><img src="assets/me-tree.webp" width="800" height="1000" loading="lazy" alt="Me holding a netted Christmas tree over my head beside a car."><span class="when">2024</span></div>
-      <div class="float"><img src="assets/me-telescope.webp" width="800" height="1000" loading="lazy" alt="Me at night beside a telescope on a tripod."><span class="when">2023</span></div>
-      <div class="float"><img src="assets/astro-moon.webp" width="800" height="1000" loading="lazy" alt="The gibbous moon through my telescope, craters and bright ray systems across the disc."><span class="when">2023</span></div>
-      <div class="float"><img src="assets/astro-sun.webp" width="800" height="1000" loading="lazy" alt="The sun in hydrogen-alpha through my telescope, dark filaments winding across the disc."><span class="when">2023</span></div>
-      <div class="float"><img src="assets/me-ski.webp" width="800" height="1000" loading="lazy" alt="Me as a kid on skis in a green jacket at the top of a run."><span class="when">2018</span></div>
-      <div class="float"><img src="assets/me-karate.webp" width="800" height="1000" loading="lazy" alt="Me as a young kid in a karate uniform holding a trophy and a sparring helmet."><span class="when">2014</span></div>
-    </div>
-    <p class="stage-hint">Click or tap the photos to bring the next one forward.</p>
-
-    <div class="bio">
-      <span class="lbl">About me</span>
-      <div class="text">
-        <p class="big">Mostly cards and dark skies.</p>
-        <p class="body-copy">Card magic is the hobby I practice the most. I learn a sleight at the
-          coffee table and repeat it until nobody watching can spot it, which is also why my table
-          and dorm room have far more decks than they need. I play poker too, but I always keep the
-          two apart: I never stack the deck in a real game.</p>
-        <p class="body-copy">Astrophotography started in a classroom and moved outside. For an
-          observation challenge I logged 40 Messier objects, mostly through a telescope set up on a
-          park path after dark. I'm also a citizen scientist with NASA JPL's Exoplanet Watch, which
-          uses volunteers' observations to keep the predicted transit times of known exoplanets
-          accurate.</p>
-        <p class="body-copy">I've been skiing and practicing karate since I was 5; the trophy in the
-          last photo is from a 2014 tournament.</p>
-        <p class="body-copy">Recently, I've been hiking, sometimes early enough to need a headlamp.
-          I've also been practicing cubing, down to sub-30 on the 3x3 and sub-10 on the Pyraminx.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="site" id="contact">
-  <div class="wrap">
-    <span class="lbl">Contact</span>
-    <p class="cta">Looking for work in quantitative research, ML, and
-      software. <a href="mailto:rohansky@mit.edu">Say hello →</a></p>
-
-    <div class="foot-rows">
-      <div class="c"><span class="lbl">Email</span>
-        <a href="mailto:rohansky@mit.edu">rohansky@mit.edu</a></div>
-      <div class="c"><span class="lbl">LinkedIn</span>
-        <a href="https://www.linkedin.com/in/rohan-raghu/" rel="noopener">in/rohan-raghu</a></div>
-      <div class="c"><span class="lbl">GitHub</span>
-        <a href="https://github.com/rohanKraghu" target="_blank" rel="noopener">rohanKraghu</a></div>
-      <div class="c"><span class="lbl">Resume &amp; CV</span>
-        <a href="https://drive.google.com/file/d/1UW79_YkT75EXo4CSBRI5zAsjaoH72mxc/view" target="_blank" rel="noopener">Resume (PDF)</a>
-        <a href="https://drive.google.com/file/d/1a4m2MELCSOLzXVYQ5rJhc83yZAnm_Ekg/view" target="_blank" rel="noopener">CV (PDF)</a></div>
-    </div>
-
-    <div class="colophon">
-      <span>© <span id="yr">2026</span> Rohan Raghu</span>
-      <span>Set in Ranade and Inter.</span>
-    </div>
-  </div>
-</footer>
-
+<footer>© <span id="yr">2026</span> Rohan Raghu. Set in IBM Plex Mono. The drawing is the <a href="https://en.wikipedia.org/wiki/Lorenz_system" target="_blank" rel="noopener">Lorenz system</a>.</footer>
+</div>
 <script>
-(function () {
-  "use strict";
-  document.getElementById("yr").textContent = new Date().getFullYear();
-
-  var tabs = [].slice.call(document.querySelectorAll('[role="tab"]'));
-  if (!tabs.length) return;
-  var bar = document.querySelector(".tabbar");
-
-  function byHash(hash) {
-    for (var i = 0; i < tabs.length; i++) {
-      if (tabs[i].dataset.hash === hash) return tabs[i];
-    }
-    return null;
-  }
-
-  function select(tab, focus, scroll) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute("aria-selected", String(on));
-      t.tabIndex = on ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-    });
-
-    if (scroll !== false && bar && bar.getBoundingClientRect().top < 0) {
-      window.scrollTo({ top: bar.offsetTop, behavior: "smooth" });
-    }
-    if (focus) tab.focus();
-  }
-
-  function open(tab, focus) {
-    select(tab, focus);
-    if (window.history && history.replaceState) {
-      history.replaceState(null, "", "#" + tab.dataset.hash);
-    }
-  }
-
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener("click", function () { open(tab, false); });
-    tab.addEventListener("keydown", function (e) {
-      var k = e.key, next = null;
-      if (k === "ArrowRight") next = tabs[(i + 1) % tabs.length];
-      else if (k === "ArrowLeft") next = tabs[(i - 1 + tabs.length) % tabs.length];
-      else if (k === "Home") next = tabs[0];
-      else if (k === "End") next = tabs[tabs.length - 1];
-      if (next) { e.preventDefault(); open(next, true); }
-    });
-  });
-
-  function fromHash(scroll) {
-    var tab = byHash((location.hash || "").replace(/^#/, ""));
-    if (tab) select(tab, false, scroll);
-  }
-  fromHash(false);
-  window.addEventListener("hashchange", function () { fromHash(true); });
-})();
-
-(function () {
-  "use strict";
-  var root = document.documentElement;
-  var btns = [].slice.call(document.querySelectorAll(".mode button"));
-  function setMode(mode) {
-    root.dataset.mode = mode;
-    btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.mode === mode)); });
-  }
-  btns.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var personal = b.dataset.mode === "personal";
-      setMode(b.dataset.mode);
-      history.replaceState(null, "", personal ? "#personal" : location.pathname);
-      window.scrollTo(0, 0);
-    });
-  });
-  function fromHash() { setMode(location.hash === "#personal" ? "personal" : "professional"); }
-  fromHash();
-  window.addEventListener("hashchange", fromHash);
-
-  var sw = document.querySelector(".mode"), popTimer = 0;
-  function pop() {
-    if (!sw || document.hidden) return;
-    sw.classList.remove("pop");
-    void sw.offsetWidth; // restart the animation
-    sw.classList.add("pop");
-  }
-  if (sw && !(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) {
-    setTimeout(pop, 700);
-    popTimer = setInterval(pop, 8000);
-    sw.addEventListener("click", function () { clearInterval(popTimer); });
-  }
-
-  var stage = document.getElementById("stage");
-  if (stage) {
-    var pics = [].slice.call(stage.querySelectorAll(".float")), front = 0;
-    function stack() {
-      pics.forEach(function (el, i) {
-        el.style.zIndex = pics.length - ((front - i + pics.length) % pics.length);
-        el.classList.toggle("front", i === front);
-      });
-    }
-    function advance() { front = (front + 1) % pics.length; stack(); }
-    stage.addEventListener("click", advance);
-    stage.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); advance(); }
-    });
-    stack();
-  }
-
-  var track = document.getElementById("work-gallery");
-  var prev = document.getElementById("gal-prev"), next = document.getElementById("gal-next");
-  if (!track || !prev || !next) return;
-  function step(dir) {
-    var card = track.querySelector(".item");
-    var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
-    track.scrollBy({ left: dir * (card.offsetWidth + gap), behavior: "smooth" });
-  }
-  function update() {
-    prev.disabled = track.scrollLeft <= 2;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
-  }
-  prev.addEventListener("click", function () { step(-1); });
-  next.addEventListener("click", function () { step(1); });
-  track.addEventListener("keydown", function (e) {
-    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
-    else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
-  });
-  track.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update);
-  update();
-})();
-
+document.getElementById("yr").textContent = new Date().getFullYear();
 (function () {
   "use strict";
 
@@ -1207,7 +285,7 @@
 
   var w = 0, h = 0, scale = 1, ox = 0, oy = 0, zMid = 0;
   var x = 0, y = 0, z = 0, sx = 0, sy = 0;
-  var accent = "#8A4B2A";
+  var accent = "#222222";
   var raf = 0, onScreen = true, still = false, pendingResize = 0, settleTimer = 0;
 
   function mq(q) { return window.matchMedia ? window.matchMedia(q) : null; }
@@ -1254,22 +332,23 @@
     z += d / 6 * (k1z + 2 * k2z + 2 * k3z + k4z);
   }
 
+  // Dotted trace: a dot every DOT steps, so fast stretches spread out and slow ones bunch up.
+  var DOT = 3, n3 = 0;
   function trace(steps, alpha) {
     ctx.globalAlpha = alpha;
-    ctx.strokeStyle = accent;
+    ctx.fillStyle = accent;
     ctx.beginPath();
-    ctx.moveTo(sx, sy);
     for (var i = 0; i < steps; i++) {
       rk4();
 
       if (!isFinite(x) || !isFinite(y) || !isFinite(z) ||
           Math.abs(x) > 1e4 || Math.abs(z) > 1e4) {
-        reseed(); ctx.moveTo(sx, sy); continue;
+        reseed(); continue;
       }
       sx = toX(x); sy = toY(z);
-      ctx.lineTo(sx, sy);
+      if (++n3 % DOT === 0) ctx.rect(sx - 0.6, sy - 0.6, 1.2, 1.2);
     }
-    ctx.stroke();
+    ctx.fill();
     ctx.globalAlpha = 1;
   }
 
@@ -1506,6 +585,5 @@
   timers.push(setTimeout(finish, last + 760));
 })();
 </script>
-
 </body>
 </html>
