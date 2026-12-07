@@ -5,10 +5,10 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1200px;height:630px}
-body{background:#F3F1EC;overflow:hidden;display:grid;place-items:center}
+body{background:#FAFAF8;overflow:hidden;display:grid;place-items:center}
 .art{position:relative;width:440px;height:578px}
 canvas{
-  position:absolute;inset:0;width:100%;height:100%;opacity:.7;
+  position:absolute;inset:0;width:100%;height:100%;opacity:1;
   -webkit-mask-image:radial-gradient(ellipse 70% 72% at 50% 50%,#000 58%,transparent 100%);
           mask-image:radial-gradient(ellipse 70% 72% at 50% 50%,#000 58%,transparent 100%);
 }
@@ -33,12 +33,13 @@ canvas{
     var a4=sg*(cy-cx),b4=cx*(rh-cz)-cy,c4=cx*cy-bt*cz;
     px+=d/6*(a1+2*a2+2*a3+a4); py+=d/6*(b1+2*b2+2*b3+b4); pz+=d/6*(c1+2*c2+2*c3+c4);
   }
-  x.lineWidth=1.9; x.lineJoin=x.lineCap='round'; x.strokeStyle='#8A4B2A';
+  // Dotted ink trace, matching the home page attractor.
+  x.fillStyle='#222';
   for(var band=0;band<5;band++){
-    x.globalAlpha=[0.16,0.26,0.40,0.60,0.92][band];
-    x.beginPath(); x.moveTo(tx(px),ty(pz));
-    for(var i=0;i<6000;i++){ rk4(); x.lineTo(tx(px),ty(pz)); }
-    x.stroke();
+    x.globalAlpha=[0.35,0.5,0.65,0.82,1][band];
+    x.beginPath();
+    for(var i=0;i<6000;i++){ rk4(); if(i%3===0) x.rect(tx(px)-1.6,ty(pz)-1.6,3.2,3.2); }
+    x.fill();
   }
 })();
 </script></body></html>
